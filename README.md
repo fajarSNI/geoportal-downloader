@@ -25,3 +25,10 @@ Perintah itu menjalankan pemeriksaan otomatis dan membuat ZIP di
 Kode plugin menggunakan GNU GPL versi 3.0. Lihat berkas
 [`LICENSE`](LICENSE). Data yang diunduh tetap tunduk pada lisensi masing-masing
 sumber.
+
+## Kontak
+
+- **Author:** Fajar SNI
+- **Email:** [fajar0971@gmail.com](mailto:fajar0971@gmail.com)
+- **Bug Report:** [GitHub Issues](https://github.com/fajarSNI/geoportal-downloader/issues)
+- **Traktir Kopi:** [teer.id/fajarsni](https://teer.id/fajarsni)
