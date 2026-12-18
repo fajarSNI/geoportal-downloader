@@ -5,8 +5,7 @@ ATLAS ATR/BPN, dan geoportal daerah. Data vektor disimpan sebagai GeoPackage,
 sedangkan data raster disimpan sebagai GeoTIFF, beserta metadata sumber dan
 atribusi.
 
-Panduan penggunaan lengkap ada di
-[`README plugin`](geoportal_downloader/README.md).
+Panduan penggunaan tersedia di [README plugin](geoportal_downloader/README.md).
 
 ## Kompatibilitas
 
