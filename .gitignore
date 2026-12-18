@@ -1,0 +1,35 @@
+# Python / QGIS build & cache artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+dist/
+*.log
+*.gpkg
+*.tif
+*.tiff
+geoportal_downloader/logproses.md
+
+# Workspace-generated files and Codex artifacts
+/.agents/
+/.cloud-attachments/
+/.freebuff/
+/x.gpkg
+/atribusi.txt
+/geoportal-downloader-rencana-plugin-qgis.md
+/docs/superpowers/
+
+# Private credentials
+**/.env
+**/.env.*
+!**/.env.example
+**/credentials*.json
+**/secrets*.json
+**/*.pem
+**/*.key
+**/*.p12
+**/*.pfx
+
+# OS / editor artifacts
+.DS_Store
+Thumbs.db
+*.swp
