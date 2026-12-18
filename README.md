@@ -9,6 +9,20 @@ Kode plugin berada di folder [`geoportal_downloader`](geoportal_downloader/).
 Panduan instalasi, penggunaan, dan pengembangan ada di
 [`geoportal_downloader/README.md`](geoportal_downloader/README.md).
 
+## Kompatibilitas
+
+- QGIS 3.28 atau lebih baru
+- Data vektor diunduh sebagai GeoPackage
+- Data raster diunduh sebagai GeoTIFF
+
+## Instalasi
+
+1. Unduh ZIP versi terbaru dari halaman [Releases](https://github.com/fajarSNI/geoportal-downloader/releases).
+2. Buka QGIS → **Plugins** → **Manage and Install Plugins**.
+3. Pilih tab **Install from ZIP**.
+4. Pilih file `.zip` yang sudah diunduh.
+5. Klik **Install Plugin**.
+
 ## Lisensi
 
 Kode plugin menggunakan GNU GPL versi 3.0. Lihat berkas
