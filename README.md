@@ -9,17 +9,6 @@ Kode plugin berada di folder [`geoportal_downloader`](geoportal_downloader/).
 Panduan instalasi, penggunaan, dan pengembangan ada di
 [`geoportal_downloader/README.md`](geoportal_downloader/README.md).
 
-## Pemeriksaan dan pembuatan paket
-
-Di Windows, jalankan dari folder utama repo:
-
-```powershell
-.\tools\pasang.ps1 -TanpaPasang
-```
-
-Perintah itu menjalankan pemeriksaan otomatis dan membuat ZIP di
-`geoportal_downloader/dist/` tanpa memasang plugin ke profil QGIS.
-
 ## Lisensi
 
 Kode plugin menggunakan GNU GPL versi 3.0. Lihat berkas
