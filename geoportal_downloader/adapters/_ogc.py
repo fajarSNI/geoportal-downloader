@@ -2,7 +2,7 @@
 
 import logging
 import time
-import xml.etree.ElementTree as ET
+import xml.etree.ElementTree as ET  # nosec B405 - input dibatasi dan DTD ditolak sebelum parse.
 
 from qgis.core import QgsCoordinateReferenceSystem, QgsDataSourceUri, QgsProject, QgsRasterLayer
 
@@ -17,6 +17,9 @@ TIMEOUT_UNDUH = 180
 TTL_KATALOG = 7 * 24 * 3600
 WFS_BATCH = 1000
 MAKS_FITUR_WFS = 50000
+MAKS_XML_BYTES = 20 * 1024 * 1024
+
+XmlParseError = ET.ParseError
 
 
 def epsg_sah(nilai):
@@ -32,13 +35,23 @@ def epsg_sah(nilai):
 
 
 def parse_xml_aman(teks):
-    """Parse XML sambil menolak deklarasi ``<!ENTITY`` (cegah Billion Laughs)."""
+    """Parse XML portal setelah menolak DTD/entity dan membatasi ukuran input."""
     if isinstance(teks, bytes):
-        if b"<!entity" in teks.lower():
-            raise ET.ParseError("Deklarasi ENTITY XML tidak diizinkan.")
-    elif "<!entity" in str(teks or "").lower():
-        raise ET.ParseError("Deklarasi ENTITY XML tidak diizinkan.")
-    return ET.fromstring(teks)
+        if len(teks) > MAKS_XML_BYTES:
+            raise ET.ParseError("Dokumen XML melewati batas ukuran.")
+        # Deklarasi ASCII tetap terbaca setelah NUL dibuang dari UTF-16/32.
+        pemeriksaan = teks.replace(b"\x00", b"").lower()
+        deklarasi_terlarang = (b"<!doctype", b"<!entity")
+    else:
+        teks = str(teks or "")
+        if len(teks.encode("utf-8", "replace")) > MAKS_XML_BYTES:
+            raise ET.ParseError("Dokumen XML melewati batas ukuran.")
+        pemeriksaan = teks.lower()
+        deklarasi_terlarang = ("<!doctype", "<!entity")
+    if any(token in pemeriksaan for token in deklarasi_terlarang):
+        raise ET.ParseError("Deklarasi DTD/ENTITY XML tidak diizinkan.")
+    # Bandit B314 tidak mengenali guard DTD/entity dan batas ukuran di atas.
+    return ET.fromstring(teks)  # nosec B314
 
 
 def baca_exception_xml(teks):

@@ -14,10 +14,14 @@ import html
 import logging
 import re
 import time
-import xml.etree.ElementTree as ET
 
 from ..core.adapter import BaseAdapter, item
-from ..core.errors import DataTidakValid, KesalahanHttp, KesalahanPlugin
+from ..core.errors import (
+    DataTidakValid,
+    KesalahanHttp,
+    KesalahanJaringan,
+    KesalahanPlugin,
+)
 from . import _ogc
 
 LOG = logging.getLogger(__name__)
@@ -205,7 +209,8 @@ class Adapter(BaseAdapter):
                 if auth is not None:
                     kwargs["auth"] = auth
                 jawab = self.http.ambil(url, **kwargs)
-            except Exception:
+            except KesalahanJaringan as exc:
+                LOG.debug("Kandidat WMS gagal (%s): %s", url, exc)
                 continue
             if jawab.kode_status in (401, 403):
                 perlu_login = True
@@ -221,7 +226,8 @@ class Adapter(BaseAdapter):
                 if auth is not None:
                     kwargs["auth"] = auth
                 jawab = self.http.ambil(url, **kwargs)
-            except Exception:
+            except KesalahanJaringan as exc:
+                LOG.debug("Kandidat CSW gagal (%s): %s", url, exc)
                 continue
             if jawab.kode_status in (401, 403):
                 perlu_login = True
@@ -284,7 +290,7 @@ class Adapter(BaseAdapter):
             try:
                 info = _parse_wms_capabilities(xml_teks)
                 n_layer = len(info["layers"])
-            except ET.ParseError:
+            except _ogc.XmlParseError:
                 n_layer = 0
             wfs = _ogc.layer_wfs_capabilities(
                 self.http,
@@ -310,7 +316,7 @@ class Adapter(BaseAdapter):
     def _cari_wms(self, url, xml_teks, kata_kecil, bbox, tema_kecil):
         try:
             info = _parse_wms_capabilities(xml_teks)
-        except ET.ParseError as exc:
+        except _ogc.XmlParseError as exc:
             raise DataTidakValid("XML WMS GetCapabilities tidak sah.", detail=str(exc))
 
         wfs_layers = _ogc.layer_wfs_capabilities(
@@ -434,7 +440,7 @@ class Adapter(BaseAdapter):
                 raise KesalahanHttp(jawab.kode_status, url=url)
             try:
                 akar = _ogc.parse_xml_aman(jawab.teks)
-            except ET.ParseError as exc:
+            except _ogc.XmlParseError as exc:
                 raise DataTidakValid("Balasan CSW bukan XML yang sah.", detail=str(exc))
 
             records = [e for e in akar.iter() if e.tag.endswith("Record")]

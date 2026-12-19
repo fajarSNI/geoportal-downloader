@@ -13,7 +13,12 @@ from qgis.core import QgsProject, QgsVectorLayer
 
 from ..core import geopackage
 from ..core.adapter import BaseAdapter, item, lapor
-from ..core.errors import DataTidakValid, KesalahanHttp, KesalahanPlugin
+from ..core.errors import (
+    DataTidakValid,
+    KesalahanHttp,
+    KesalahanJaringan,
+    KesalahanPlugin,
+)
 from . import _arcgis
 
 LOG = logging.getLogger(__name__)
@@ -91,7 +96,10 @@ class Adapter(BaseAdapter):
                 jawab = self.http.ambil(
                     kandidat, params={"f": "json"}, timeout=TIMEOUT_KATALOG
                 )
-            except Exception:
+            except KesalahanJaringan as exc:
+                LOG.debug(
+                    "Kandidat akar ArcGIS gagal (%s): %s", kandidat, exc
+                )
                 continue
             if jawab.kode_status in (401, 403):
                 perlu_login = True
@@ -100,7 +108,12 @@ class Adapter(BaseAdapter):
                 continue
             try:
                 data = jawab.json()
-            except DataTidakValid:
+            except DataTidakValid as exc:
+                LOG.debug(
+                    "Kandidat akar ArcGIS bukan JSON sah (%s): %s",
+                    kandidat,
+                    exc,
+                )
                 continue
             if isinstance(data, dict) and not data.get("error") and any(
                 k in data for k in ("services", "folders", "currentVersion")

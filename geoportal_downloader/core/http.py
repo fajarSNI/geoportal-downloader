@@ -63,7 +63,7 @@ class HttpClient:
     """Sesi HTTP bersama dengan jeda antar-permintaan."""
 
     USER_AGENT = (
-        "GeoportalDownloader-QGIS/0.7.2 (+https://github.com/fajarSNI/geoportal-downloader)"
+        "GeoportalDownloader-QGIS/0.7.3 (+https://github.com/fajarSNI/geoportal-downloader)"
     )
 
     def __init__(self, timeout=60.0, jeda_detik=0.3, sesi=None, user_agent=None):
