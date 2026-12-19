@@ -33,12 +33,7 @@ bersih:
 
 
 zip:
-	@rm -rf $(DIST)/$(NAMA)
-	@mkdir -p $(DIST)/$(NAMA)
-	@(cd $(AKAR) && tar -cf - --exclude='dist' --exclude='__pycache__' --exclude='*.pyc' --exclude='*.log' --exclude='.git' --exclude='test' --exclude='logproses.md' --exclude='Makefile' .) | (cd $(DIST)/$(NAMA) && tar -xf -)
-	@rm -rf $(DIST)/$(NAMA)/dist
-	@cd $(DIST) && $(PYTHON) -m zipfile -c $(NAMA)-$(VERSI).zip $(NAMA)
-	@rm -rf $(DIST)/$(NAMA)
+	@cd "$(AKAR)" && $(PYTHON) ../tools/build_plugin_zip.py
 	@echo "Zip siap: $(ZIP)"
 
 install: zip
