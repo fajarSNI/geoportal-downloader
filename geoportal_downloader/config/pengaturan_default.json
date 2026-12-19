@@ -1,0 +1,11 @@
+{
+  "versi": 1,
+  "timeout_detik": 60,
+  "jeda_ms": 300,
+  "permintaan_paralel": 2,
+  "aoi_maks_derajat_persegi": 0.25,
+  "deteksi_timeout_detik": 8,
+  "cache_hari": 7,
+  "status_cache_hari": 30,
+  "jign_harvest_url": ""
+}

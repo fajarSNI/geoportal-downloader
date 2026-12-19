@@ -1,0 +1,4220 @@
+{
+  "versi": 1,
+  "sumber": "Ina-GeoID — Info Simpul Jaringan",
+  "sumber_url": "https://tanahair.indonesia.go.id/peta/apis/simpul-jaringan/all/sj",
+  "diperbarui": "2026-12-06",
+  "jumlah": {
+    "provinsi": 37,
+    "kabupaten": 309,
+    "kota": 79,
+    "nasional": 54,
+    "total": 425
+  },
+  "simpul": [
+    {
+      "kode": "11",
+      "wilayah": "Provinsi Aceh",
+      "kategori": "provinsi",
+      "nama": "Provinsi Aceh",
+      "url": "https://sig.acehprov.go.id",
+      "url_csw": "https://sig.acehprov.go.id/catalogue/csw",
+      "status": "OK"
+    },
+    {
+      "kode": "12",
+      "wilayah": "Provinsi Sumatera Utara",
+      "kategori": "provinsi",
+      "nama": "Provinsi Sumatera Utara",
+      "url": "https://sumutprov.ina-sdi.or.id",
+      "url_csw": "https://sumutprov.ina-sdi.or.id/csw",
+      "status": "ERROR"
+    },
+    {
+      "kode": "13",
+      "wilayah": "Provinsi Sumatera Barat",
+      "kategori": "provinsi",
+      "nama": "Provinsi Sumatera Barat",
+      "url": "https://geoportal.sumbarprov.go.id",
+      "url_csw": "https://geoportal.sumbarprov.go.id/catalogue/csw",
+      "status": "ERROR"
+    },
+    {
+      "kode": "14",
+      "wilayah": "Provinsi Riau",
+      "kategori": "provinsi",
+      "nama": "Provinsi Riau",
+      "url": "https://geoportal.riau.go.id",
+      "url_csw": "https://geoportal.riau.go.id/csw?service=CSW&version=2.0.2&request=GetCapabilities",
+      "status": "ERROR"
+    },
+    {
+      "kode": "15",
+      "wilayah": "Provinsi Jambi",
+      "kategori": "provinsi",
+      "nama": "Provinsi Jambi",
+      "url": "http://jambiprov.ina-sdi.or.id",
+      "url_csw": "http://jambiprov.ina-sdi.or.id/csw",
+      "status": "ERROR"
+    },
+    {
+      "kode": "16",
+      "wilayah": "Provinsi Sumatera Selatan",
+      "kategori": "provinsi",
+      "nama": "Provinsi Sumatera Selatan",
+      "url": "https://geoportal.sumselprov.go.id",
+      "url_csw": "https://geoportal.sumselprov.go.id/csw",
+      "status": "ERROR"
+    },
+    {
+      "kode": "17",
+      "wilayah": "Provinsi Bengkulu",
+      "kategori": "provinsi",
+      "nama": "Provinsi Bengkulu",
+      "url": "https://geo.bengkuluprov.go.id",
+      "url_csw": "https://geo.bengkuluprov.go.id/csw",
+      "status": "OK"
+    },
+    {
+      "kode": "18",
+      "wilayah": "Provinsi Lampung",
+      "kategori": "provinsi",
+      "nama": "Provinsi Lampung",
+      "url": "https://palapa.lampungprov.go.id",
+      "url_csw": "https://palapa.lampungprov.go.id/csw",
+      "status": "ERROR"
+    },
+    {
+      "kode": "19",
+      "wilayah": "Provinsi Kepulauan Bangka Belitung",
+      "kategori": "provinsi",
+      "nama": "Provinsi Kepulauan Bangka Belitung",
+      "url": "https://geoportal.babelprov.go.id",
+      "url_csw": "https://geoportal.babelprov.go.id/csw",
+      "status": "OK"
+    },
+    {
+      "kode": "21",
+      "wilayah": "Provinsi Kepulauan Riau",
+      "kategori": "provinsi",
+      "nama": "Provinsi Kepulauan Riau",
+      "url": "https://geoportal.kepriprov.go.id",
+      "url_csw": "https://geoportal.riau.go.id/geonetwork/srv/eng/csw?service=CSW&request=GetCapabilities",
+      "status": "ERROR"
+    },
+    {
+      "kode": "31",
+      "wilayah": "Provinsi Daerah Khusus Ibukota Jakarta",
+      "kategori": "provinsi",
+      "nama": "Provinsi Daerah Khusus Ibukota Jakarta",
+      "url": "https://jakartasatu.jakarta.go.id",
+      "url_csw": "https://dcktrp.jakarta.go.id/geonetwork/srv/eng/csw",
+      "status": "ERROR"
+    },
+    {
+      "kode": "32",
+      "wilayah": "Provinsi Jawa Barat",
+      "kategori": "provinsi",
+      "nama": "Provinsi Jawa Barat",
+      "url": "https://sapeta.jabarprov.go.id",
+      "url_csw": "https://geonetwork.jabarprov.go.id/geonetwork/srv/eng/csw?SERVICE=CSW&VERSION=2.0.2&REQUEST=GetCapabilities",
+      "status": "ERROR"
+    },
+    {
+      "kode": "33",
+      "wilayah": "Provinsi Jawa Tengah",
+      "kategori": "provinsi",
+      "nama": "Provinsi Jawa Tengah",
+      "url": "https://satupeta.jatengprov.go.id",
+      "url_csw": "https://satupeta.jatengprov.go.id/csw",
+      "status": "OK"
+    },
+    {
+      "kode": "34",
+      "wilayah": "Provinsi Daerah Istimewa Yogyakarta",
+      "kategori": "provinsi",
+      "nama": "Provinsi Daerah Istimewa Yogyakarta",
+      "url": "https://geoportal.jogjaprov.go.id",
+      "url_csw": "https://geoportal-csw.jogjaprov.go.id/csw",
+      "status": "ERROR"
+    },
+    {
+      "kode": "35",
+      "wilayah": "Provinsi Jawa Timur",
+      "kategori": "provinsi",
+      "nama": "Provinsi Jawa Timur",
+      "url": "https://geoportal.jatimprov.go.id",
+      "url_csw": "https://geoportal.jatimprov.go.id/csw",
+      "status": "OK"
+    },
+    {
+      "kode": "36",
+      "wilayah": "Provinsi Banten",
+      "kategori": "provinsi",
+      "nama": "Provinsi Banten",
+      "url": "https://data.bantenprov.go.id/metadata",
+      "url_csw": "https://data.bantenprov.go.id/metadata/csw",
+      "status": "ERROR"
+    },
+    {
+      "kode": "51",
+      "wilayah": "Provinsi Bali",
+      "kategori": "provinsi",
+      "nama": "Provinsi Bali",
+      "url": "https://geoportal.baliprov.go.id",
+      "url_csw": "https://geoportal.baliprov.go.id/csw",
+      "status": "ERROR"
+    },
+    {
+      "kode": "52",
+      "wilayah": "Provinsi Nusa Tenggara Barat",
+      "kategori": "provinsi",
+      "nama": "Provinsi Nusa Tenggara Barat",
+      "url": "https://geoportal.ntbprov.go.id",
+      "url_csw": "https://geoportal.ntbprov.go.id/csw?",
+      "status": "OK"
+    },
+    {
+      "kode": "53",
+      "wilayah": "Provinsi Nusa Tenggara Timur",
+      "kategori": "provinsi",
+      "nama": "Provinsi Nusa Tenggara Timur",
+      "url": "http://nttprov.ina-sdi.or.id",
+      "url_csw": "http://nttprov.ina-sdi.or.id/csw",
+      "status": "OK"
+    },
+    {
+      "kode": "61",
+      "wilayah": "Provinsi Kalimantan Barat",
+      "kategori": "provinsi",
+      "nama": "Provinsi Kalimantan Barat",
+      "url": "http://geospasial.kalbarprov.go.id",
+      "url_csw": "http://geospasial.kalbarprov.go.id/csw",
+      "status": "ERROR"
+    },
+    {
+      "kode": "62",
+      "wilayah": "Provinsi Kalimantan Tengah",
+      "kategori": "provinsi",
+      "nama": "Provinsi Kalimantan Tengah",
+      "url": "https://geoportal.kalteng.go.id",
+      "url_csw": "https://geoportal.kalteng.go.id/csw",
+      "status": "ERROR"
+    },
+    {
+      "kode": "63",
+      "wilayah": "Provinsi Kalimantan Selatan",
+      "kategori": "provinsi",
+      "nama": "Provinsi Kalimantan Selatan",
+      "url": "https://geoportal.kalselprov.go.id/WebPortal",
+      "url_csw": "http://geoservice.kalselprov.go.id/geoserver/csw",
+      "status": "ERROR"
+    },
+    {
+      "kode": "64",
+      "wilayah": "Provinsi Kalimantan Timur",
+      "kategori": "provinsi",
+      "nama": "Provinsi Kalimantan Timur",
+      "url": "https://jigd.kaltimprov.go.id",
+      "url_csw": "https://geonetwork.kaltimprov.go.id/geonetwork/srv/eng/csw",
+      "status": "OK"
+    },
+    {
+      "kode": "65",
+      "wilayah": "Provinsi Kalimantan Utara",
+      "kategori": "provinsi",
+      "nama": "Provinsi Kalimantan Utara",
+      "url": "http://geoportal.kaltaraprov.go.id",
+      "url_csw": "https://geoportal.kaltaraprov.go.id/csw",
+      "status": "ERROR"
+    },
+    {
+      "kode": "71",
+      "wilayah": "Provinsi Sulawesi Utara",
+      "kategori": "provinsi",
+      "nama": "Provinsi Sulawesi Utara",
+      "url": "http://geoportal.sulutprov.go.id",
+      "url_csw": "http://geoportal.sulutprov.go.id/csw",
+      "status": "ERROR"
+    },
+    {
+      "kode": "72",
+      "wilayah": "Provinsi Sulawesi Tengah",
+      "kategori": "provinsi",
+      "nama": "Provinsi Sulawesi Tengah",
+      "url": "https://geoportal.sultengprov.go.id",
+      "url_csw": "https://geoportal.sultengprov.go.id/csw",
+      "status": "OK"
+    },
+    {
+      "kode": "73",
+      "wilayah": "Provinsi Sulawesi Selatan",
+      "kategori": "provinsi",
+      "nama": "Provinsi Sulawesi Selatan",
+      "url": "http://geoportal.sulselprov.go.id",
+      "url_csw": "https://geoportal.sulselprov.go.id/csw",
+      "status": "ERROR"
+    },
+    {
+      "kode": "74",
+      "wilayah": "Provinsi Sulawesi Tenggara",
+      "kategori": "provinsi",
+      "nama": "Provinsi Sulawesi Tenggara",
+      "url": "http://sultraprov.ina-sdi.or.id",
+      "url_csw": "http://sultraprov.ina-sdi.or.id/csw",
+      "status": "OK"
+    },
+    {
+      "kode": "75",
+      "wilayah": "Provinsi Gorontalo",
+      "kategori": "provinsi",
+      "nama": "Provinsi Gorontalo",
+      "url": "https://satupeta.gorontaloprov.go.id",
+      "url_csw": "https://satupeta.gorontaloprov.go.id/csw",
+      "status": "OK"
+    },
+    {
+      "kode": "76",
+      "wilayah": "Provinsi Sulawesi Barat",
+      "kategori": "provinsi",
+      "nama": "Provinsi Sulawesi Barat",
+      "url": "http://sulbarprov.ina-sdi.or.id",
+      "url_csw": "http://sulbarprov.ina-sdi.or.id/csw?",
+      "status": "OK"
+    },
+    {
+      "kode": "81",
+      "wilayah": "Provinsi Maluku",
+      "kategori": "provinsi",
+      "nama": "Provinsi Maluku",
+      "url": "http://maluku.ina-sdi.or.id",
+      "url_csw": "http://maluku.ina-sdi.or.id/csw",
+      "status": "OK"
+    },
+    {
+      "kode": "82",
+      "wilayah": "Provinsi Maluku Utara",
+      "kategori": "provinsi",
+      "nama": "Provinsi Maluku Utara",
+      "url": "http://malukuutara.ina-sdi.or.id",
+      "url_csw": "http://malukuutara.ina-sdi.or.id/csw",
+      "status": "OK"
+    },
+    {
+      "kode": "91",
+      "wilayah": "Provinsi Papua",
+      "kategori": "provinsi",
+      "nama": "Provinsi Papua",
+      "url": "http://simtaru.papua.go.id",
+      "url_csw": "https://simtaru.papua.go.id/catalogue/csw?service=CSW&version=2.0.2&request=GetCapabilities",
+      "status": "ERROR"
+    },
+    {
+      "kode": "92",
+      "wilayah": "Provinsi Papua Barat",
+      "kategori": "provinsi",
+      "nama": "Provinsi Papua Barat",
+      "url": "https://geoportal.papuabaratprov.go.id",
+      "url_csw": "https://geoportal.papuabaratprov.go.id/csw",
+      "status": "OK"
+    },
+    {
+      "kode": "93",
+      "wilayah": "Provinsi Papua Selatan",
+      "kategori": "provinsi",
+      "nama": "Provinsi Papua Selatan",
+      "url": "https://geoportal.papuaselatan.go.id",
+      "url_csw": "https://geoportal.papuaselatan.go.id/csw",
+      "status": "OK"
+    },
+    {
+      "kode": "95",
+      "wilayah": "Provinsi Papua Pegunungan",
+      "kategori": "provinsi",
+      "nama": "Provinsi Papua Pegunungan",
+      "url": "https://geoportal.papuapegunungan.go.id",
+      "url_csw": "https://geoportal.papuapegunungan.go.id/csw",
+      "status": "OK"
+    },
+    {
+      "kode": "96",
+      "wilayah": "Provinsi Papua Barat Daya",
+      "kategori": "provinsi",
+      "nama": "Provinsi Papua Barat Daya",
+      "url": "https://geoportal.papuabaratdayaprov.go.id",
+      "url_csw": "https://geoportal.papuabaratdayaprov.go.id/csw",
+      "status": "OK"
+    },
+    {
+      "kode": "1101",
+      "wilayah": "Kabupaten Aceh Selatan",
+      "kategori": "kabupaten",
+      "nama": "Kabupaten Aceh Selatan",
+      "url": "http://acehselatankab.ina-sdi.or.id",
+      "url_csw": "http://acehselatankab.ina-sdi.or.id/csw",
+      "status": "OK"
+    },
+    {
+      "kode": "1102",
+      "wilayah": "Kabupaten Aceh Tenggara",
+      "kategori": "kabupaten",
+      "nama": "Kabupaten Aceh Tenggara",
+      "url": "http://acehtenggarakab.ina-sdi.or.id",
+      "url_csw": "http://acehtenggarakab.ina-sdi.or.id/csw",
+      "status": "OK"
+    },
+    {
+      "kode": "1103",
+      "wilayah": "Kabupaten Aceh Timur",
+      "kategori": "kabupaten",
+      "nama": "Kabupaten Aceh Timur",
+      "url": "http://acehtimurkab.ina-sdi.or.id",
+      "url_csw": "http://acehtimurkab.ina-sdi.or.id/csw",
+      "status": "OK"
+    },
+    {
+      "kode": "1104",
+      "wilayah": "Kabupaten Aceh Tengah",
+      "kategori": "kabupaten",
+      "nama": "Kabupaten Aceh Tengah",
+      "url": "https://acehtengahkab.ina-sdi.or.id",
+      "url_csw": "https://acehtengahkab.ina-sdi.or.id/csw",
+      "status": "OK"
+    },
+    {
+      "kode": "1105",
+      "wilayah": "Kabupaten Aceh Barat",
+      "kategori": "kabupaten",
+      "nama": "Kabupaten Aceh Barat",
+      "url": "https://acehbaratkab.ina-sdi.or.id",
+      "url_csw": "https://acehbaratkab.ina-sdi.or.id/csw",
+      "status": "ERROR"
+    },
+    {
+      "kode": "1106",
+      "wilayah": "Kabupaten Aceh Besar",
+      "kategori": "kabupaten",
+      "nama": "Kabupaten Aceh Besar",
+      "url": "http://acehbesarkab.ina-sdi.or.id",
+      "url_csw": "http://acehbesarkab.ina-sdi.or.id/csw",
+      "status": "OK"
+    },
+    {
+      "kode": "1107",
+      "wilayah": "Kabupaten Pidie",
+      "kategori": "kabupaten",
+      "nama": "Kabupaten Pidie",
+      "url": "http://geoportal.pidiekab.go.id",
+      "url_csw": "http://geoportal.pidiekab.go.id/csw",
+      "status": "ERROR"
+    },
+    {
+      "kode": "1108",
+      "wilayah": "Kabupaten Aceh Utara",
+      "kategori": "kabupaten",
+      "nama": "Kabupaten Aceh Utara",
+      "url": "http://acehutarakab.ina-sdi.or.id",
+      "url_csw": "http://acehutarakab.ina-sdi.or.id/csw",
+      "status": "OK"
+    },
+    {
+      "kode": "1109",
+      "wilayah": "Kabupaten Simeulue",
+      "kategori": "kabupaten",
+      "nama": "Kabupaten Simeulue",
+      "url": "http://simeuluekab.ina-sdi.or.id",
+      "url_csw": "http://simeuluekab.ina-sdi.or.id/csw",
+      "status": "OK"
+    },
+    {
+      "kode": "1110",
+      "wilayah": "Kabupaten Aceh Singkil",
+      "kategori": "kabupaten",
+      "nama": "Kabupaten Aceh Singkil",
+      "url": "http://acehsingkilkab.ina-sdi.or.id",
+      "url_csw": "http://acehsingkilkab.ina-sdi.or.id/csw",
+      "status": "OK"
+    },
+    {
+      "kode": "1111",
+      "wilayah": "Kabupaten Bireuen",
+      "kategori": "kabupaten",
+      "nama": "Kabupaten Bireuen",
+      "url": "http://bireuenkab.ina-sdi.or.id",
+      "url_csw": "http://bireuenkab.ina-sdi.or.id/csw",
+      "status": "OK"
+    },
+    {
+      "kode": "1112",
+      "wilayah": "Kabupaten Aceh Barat Daya",
+      "kategori": "kabupaten",
+      "nama": "Kabupaten Aceh Barat Daya",
+      "url": "https://acehbaratdayakab.ina-sdi.or.id",
+      "url_csw": "https://acehbaratdayakab.ina-sdi.or.id/csw",
+      "status": "OK"
+    },
+    {
+      "kode": "1113",
+      "wilayah": "Kabupaten Gayo Lues",
+      "kategori": "kabupaten",
+      "nama": "Kabupaten Gayo Lues",
+      "url": "http://gayolueskab.ina-sdi.or.id",
+      "url_csw": "http://gayolueskab.ina-sdi.or.id/csw",
+      "status": "OK"
+    },
+    {
+      "kode": "1114",
+      "wilayah": "Kabupaten Aceh Jaya",
+      "kategori": "kabupaten",
+      "nama": "Kabupaten Aceh Jaya",
+      "url": "http://acehjayakab.ina-sdi.or.id",
+      "url_csw": "http://acehjayakab.ina-sdi.or.id/csw",
+      "status": "ERROR"
+    },
+    {
+      "kode": "1115",
+      "wilayah": "Kabupaten Nagan Raya",
+      "kategori": "kabupaten",
+      "nama": "Kabupaten Nagan Raya",
+      "url": "https://naganrayakab.ina-sdi.or.id",
+      "url_csw": "https://naganrayakab.ina-sdi.or.id/csw",
+      "status": "OK"
+    },
+    {
+      "kode": "1116",
+      "wilayah": "Kabupaten Aceh Tamiang",
+      "kategori": "kabupaten",
+      "nama": "Kabupaten Aceh Tamiang",
+      "url": "https://acehtamiangkab.ina-sdi.or.id",
+      "url_csw": "https://acehtamiangkab.ina-sdi.or.id/csw",
+      "status": "OK"
+    },
+    {
+      "kode": "1117",
+      "wilayah": "Kabupaten Bener Meriah",
+      "kategori": "kabupaten",
+      "nama": "Kabupaten Bener Meriah",
+      "url": "http://benermeriahkab.ina-sdi.or.id",
+      "url_csw": "http://benermeriahkab.ina-sdi.or.id/csw",
+      "status": "OK"
+    },
+    {
+      "kode": "1118",
+      "wilayah": "Kabupaten Pidie Jaya",
+      "kategori": "kabupaten",
+      "nama": "Kabupaten Pidie Jaya",
+      "url": "https://geoportal.pidiejayakab.go.id",
+      "url_csw": "https://geoportal.pidiejayakab.go.id/csw",
+      "status": "OK"
+    },
+    {
+      "kode": "1171",
+      "wilayah": "Kota Banda Aceh",
+      "kategori": "kota",
+      "nama": "Kota Banda Aceh",
+      "url": "https://geoportal.bandaacehkota.go.id",
+      "url_csw": "https://geoportal.bandaacehkota.go.id/csw",
+      "status": "OK"
+    },
+    {
+      "kode": "1172",
+      "wilayah": "Kota Sabang",
+      "kategori": "kota",
+      "nama": "Kota Sabang",
+      "url": "http://sabangkota.ina-sdi.or.id",
+      "url_csw": "http://sabangkota.ina-sdi.or.id/csw",
+      "status": "OK"
+    },
+    {
+      "kode": "1173",
+      "wilayah": "Kota Lhokseumawe",
+      "kategori": "kota",
+      "nama": "Kota Lhokseumawe",
+      "url": "http://lhokseumawekota.ina-sdi.or.id",
+      "url_csw": "http://lhokseumawekota.ina-sdi.or.id/csw",
+      "status": "OK"
+    },
+    {
+      "kode": "1174",
+      "wilayah": "Kota Langsa",
+      "kategori": "kota",
+      "nama": "Kota Langsa",
+      "url": "http://langsakota.ina-sdi.or.id",
+      "url_csw": "http://langsakota.ina-sdi.or.id/csw",
+      "status": "OK"
+    },
+    {
+      "kode": "1175",
+      "wilayah": "Kota Subulussalam",
+      "kategori": "kota",
+      "nama": "Kota Subulussalam",
+      "url": "http://subulussalamkota.ina-sdi.or.id",
+      "url_csw": "http://subulussalamkota.ina-sdi.or.id/csw",
+      "status": "OK"
+    },
+    {
+      "kode": "1201",
+      "wilayah": "Kabupaten Tapanuli Tengah",
+      "kategori": "kabupaten",
+      "nama": "Kabupaten Tapanuli Tengah",
+      "url": "https://tapanulitengahkab.ina-sdi.or.id",
+      "url_csw": "https://tapanulitengahkab.ina-sdi.or.id/csw",
+      "status": "ERROR"
+    },
+    {
+      "kode": "1202",
+      "wilayah": "Kabupaten Tapanuli Utara",
+      "kategori": "kabupaten",
+      "nama": "Kabupaten Tapanuli Utara",
+      "url": "https://taputkab.ina-sdi.or.id",
+      "url_csw": "https://taputkab.ina-sdi.or.id/csw",
+      "status": "OK"
+    },
+    {
+      "kode": "1203",
+      "wilayah": "Kabupaten Tapanuli Selatan",
+      "kategori": "kabupaten",
+      "nama": "Kabupaten Tapanuli Selatan",
+      "url": "http://tapselkab.ina-sdi.or.id",
+      "url_csw": "http://tapselkab.ina-sdi.or.id/csw",
+      "status": "OK"
+    },
+    {
+      "kode": "1204",
+      "wilayah": "Kabupaten Nias",
+      "kategori": "kabupaten",
+      "nama": "Kabupaten Nias",
+      "url": "https://niaskab.ina-sdi.or.id",
+      "url_csw": "https://niaskab.ina-sdi.or.id/csw",
+      "status": "ERROR"
+    },
+    {
+      "kode": "1205",
+      "wilayah": "Kabupaten Langkat",
+      "kategori": "kabupaten",
+      "nama": "Kabupaten Langkat",
+      "url": "https://langkatkab.ina-sdi.or.id",
+      "url_csw": "https://langkatkab.ina-sdi.or.id/csw",
+      "status": "ERROR"
+    },
+    {
+      "kode": "1206",
+      "wilayah": "Kabupaten Karo",
+      "kategori": "kabupaten",
+      "nama": "Kabupaten Karo",
+      "url": "https://karokab.ina-sdi.or.id",
+      "url_csw": "https://karokab.ina-sdi.or.id/csw",
+      "status": "ERROR"
+    },
+    {
+      "kode": "1207",
+      "wilayah": "Kabupaten Deli Serdang",
+      "kategori": "kabupaten",
+      "nama": "Kabupaten Deli Serdang",
+      "url": "https://geoportal.deliserdangkab.go.id",
+      "url_csw": "https://geoportal.deliserdangkab.go.id/catalogue/csw",
+      "status": "ERROR"
+    },
+    {
+      "kode": "1208",
+      "wilayah": "Kabupaten Simalungun",
+      "kategori": "kabupaten",
+      "nama": "Kabupaten Simalungun",
+      "url": "https://geoportal.simalungunkab.go.id",
+      "url_csw": "https://geoportal.simalungunkab.go.id/csw",
+      "status": "OK"
+    },
+    {
+      "kode": "1209",
+      "wilayah": "Kabupaten Asahan",
+      "kategori": "kabupaten",
+      "nama": "Kabupaten Asahan",
+      "url": "https://geoportal.asahankab.go.id",
+      "url_csw": "https://geoportal.asahankab.go.id/catalogue/csw?SERVICE=CSW&REQUEST=GetCapabilities",
+      "status": "OK"
+    },
+    {
+      "kode": "1210",
+      "wilayah": "Kabupaten Labuhanbatu",
+      "kategori": "kabupaten",
+      "nama": "Kabupaten Labuhanbatu",
+      "url": "https://labuhanbatukab.ina-sdi.or.id",
+      "url_csw": "https://labuhanbatukab.ina-sdi.or.id/csw",
+      "status": "ERROR"
+    },
+    {
+      "kode": "1211",
+      "wilayah": "Kabupaten Dairi",
+      "kategori": "kabupaten",
+      "nama": "Kabupaten Dairi",
+      "url": "https://dairikab.ina-sdi.or.id",
+      "url_csw": "https://dairikab.ina-sdi.or.id/csw",
+      "status": "ERROR"
+    },
+    {
+      "kode": "1212",
+      "wilayah": "Kabupaten Toba",
+      "kategori": "kabupaten",
+      "nama": "Kabupaten Toba",
+      "url": "https://tobakab.ina-sdi.or.id",
+      "url_csw": "https://tobakab.ina-sdi.or.id/csw",
+      "status": "ERROR"
+    },
+    {
+      "kode": "1213",
+      "wilayah": "Kabupaten Mandailing Natal",
+      "kategori": "kabupaten",
+      "nama": "Kabupaten Mandailing Natal",
+      "url": "https://madina.ina-sdi.or.id",
+      "url_csw": "https://madina.ina-sdi.or.id/csw",
+      "status": "ERROR"
+    },
+    {
+      "kode": "1215",
+      "wilayah": "Kabupaten Pakpak Bharat",
+      "kategori": "kabupaten",
+      "nama": "Kabupaten Pakpak Bharat",
+      "url": "http://geoportal.pakpakbharatkab.go.id",
+      "url_csw": "http://geoportal.pakpakbharatkab.go.id/csw",
+      "status": "ERROR"
+    },
+    {
+      "kode": "1216",
+      "wilayah": "Kabupaten Humbang Hasundutan",
+      "kategori": "kabupaten",
+      "nama": "Kabupaten Humbang Hasundutan",
+      "url": "https://humbanghasundutankab.ina-sdi.or.id",
+      "url_csw": "https://humbanghasundutankab.ina-sdi.or.id/csw",
+      "status": "ERROR"
+    },
+    {
+      "kode": "1217",
+      "wilayah": "Kabupaten Samosir",
+      "kategori": "kabupaten",
+      "nama": "Kabupaten Samosir",
+      "url": "https://samosirkab.ina-sdi.or.id",
+      "url_csw": "https://samosirkab.ina-sdi.or.id/csw",
+      "status": "ERROR"
+    },
+    {
+      "kode": "1218",
+      "wilayah": "Kabupaten Serdang Bedagai",
+      "kategori": "kabupaten",
+      "nama": "Kabupaten Serdang Bedagai",
+      "url": "https://serdangbedagaikab.ina-sdi.or.id",
+      "url_csw": "https://serdangbedagaikab.ina-sdi.or.id/csw",
+      "status": "ERROR"
+    },
+    {
+      "kode": "1219",
+      "wilayah": "Kabupaten Batu Bara",
+      "kategori": "kabupaten",
+      "nama": "Kabupaten Batu Bara",
+      "url": "http://geoportal.batubarakab.go.id",
+      "url_csw": "http://geoportal.batubarakab.go.id/csw",
+      "status": "ERROR"
+    },
+    {
+      "kode": "1220",
+      "wilayah": "Kabupaten Padang Lawas Utara",
+      "kategori": "kabupaten",
+      "nama": "Kabupaten Padang Lawas Utara",
+      "url": "http://padanglawasutarakab.ina-sdi.or.id",
+      "url_csw": "http://padanglawasutarakab.ina-sdi.or.id/csw",
+      "status": "OK"
+    },
+    {
+      "kode": "1221",
+      "wilayah": "Kabupaten Padang Lawas",
+      "kategori": "kabupaten",
+      "nama": "Kabupaten Padang Lawas",
+      "url": "https://padanglawaskab.ina-sdi.or.id",
+      "url_csw": "https://padanglawaskab.ina-sdi.or.id/csw",
+      "status": "ERROR"
+    },
+    {
+      "kode": "1222",
+      "wilayah": "Kabupaten Labuhanbatu Selatan",
+      "kategori": "kabupaten",
+      "nama": "Kabupaten Labuhanbatu Selatan",
+      "url": "https://labuhanbatuselatankab.ina-sdi.or.id",
+      "url_csw": "https://labuhanbatuselatankab.ina-sdi.or.id/csw",
+      "status": "ERROR"
+    },
+    {
+      "kode": "1223",
+      "wilayah": "Kabupaten Labuhanbatu Utara",
+      "kategori": "kabupaten",
+      "nama": "Kabupaten Labuhanbatu Utara",
+      "url": "https://labura.ina-sdi.or.id",
+      "url_csw": "https://labura.ina-sdi.or.id/csw",
+      "status": "ERROR"
+    },
+    {
+      "kode": "1224",
+      "wilayah": "Kabupaten Nias Utara",
+      "kategori": "kabupaten",
+      "nama": "Kabupaten Nias Utara",
+      "url": "https://niasutarakab.ina-sdi.or.id",
+      "url_csw": "https://niasutarakab.ina-sdi.or.id/csw",
+      "status": "ERROR"
+    },
+    {
+      "kode": "1271",
+      "wilayah": "Kota Medan",
+      "kategori": "kota",
+      "nama": "Kota Medan",
+      "url": "https://geoportal.medan.go.id",
+      "url_csw": "https://geoportal.medan.go.id/csw",
+      "status": "ERROR"
+    },
+    {
+      "kode": "1272",
+      "wilayah": "Kota Pematangsiantar",
+      "kategori": "kota",
+      "nama": "Kota Pematangsiantar",
+      "url": "https://pematangsiantarkota.ina-sdi.or.id",
+      "url_csw": "https://pematangsiantarkota.ina-sdi.or.id/csw",
+      "status": "ERROR"
+    },
+    {
+      "kode": "1274",
+      "wilayah": "Kota Tanjungbalai",
+      "kategori": "kota",
+      "nama": "Kota Tanjungbalai",
+      "url": "https://tanjungbalaikota.ina-sdi.or.id",
+      "url_csw": "https://tanjungbalaikota.ina-sdi.or.id/csw",
+      "status": "ERROR"
+    },
+    {
+      "kode": "1275",
+      "wilayah": "Kota Binjai",
+      "kategori": "kota",
+      "nama": "Kota Binjai",
+      "url": "https://binjaikota.ina-sdi.or.id",
+      "url_csw": "https://binjaikota.ina-sdi.or.id/csw",
+      "status": "ERROR"
+    },
+    {
+      "kode": "1276",
+      "wilayah": "Kota Tebing Tinggi",
+      "kategori": "kota",
+      "nama": "Kota Tebing Tinggi",
+      "url": "https://tebingtinggikota.ina-sdi.or.id",
+      "url_csw": "https://tebingtinggikota.ina-sdi.or.id/csw",
+      "status": "ERROR"
+    },
+    {
+      "kode": "1277",
+      "wilayah": "Kota Padangsidimpuan",
+      "kategori": "kota",
+      "nama": "Kota Padangsidimpuan",
+      "url": "https://padangsidimpuankota.ina-sdi.or.id",
+      "url_csw": "https://padangsidimpuankota.ina-sdi.or.id/csw",
+      "status": "ERROR"
+    },
+    {
+      "kode": "1278",
+      "wilayah": "Kota Gunungsitoli",
+      "kategori": "kota",
+      "nama": "Kota Gunungsitoli",
+      "url": "https://gunungsitolikota.ina-sdi.or.id",
+      "url_csw": "https://gunungsitolikota.ina-sdi.or.id/csw",
+      "status": "ERROR"
+    },
+    {
+      "kode": "1301",
+      "wilayah": "Kabupaten Pesisir Selatan",
+      "kategori": "kabupaten",
+      "nama": "Kabupaten Pesisir Selatan",
+      "url": "http://geoportal.pesisirselatankab.go.id",
+      "url_csw": "http://geoportal.pesisirselatankab.go.id/csw",
+      "status": "ERROR"
+    },
+    {
+      "kode": "1302",
+      "wilayah": "Kabupaten Solok",
+      "kategori": "kabupaten",
+      "nama": "Kabupaten Solok",
+      "url": "http://solokkab.ina-sdi.or.id",
+      "url_csw": "http://solokkab.ina-sdi.or.id/csw",
+      "status": "OK"
+    },
+    {
+      "kode": "1303",
+      "wilayah": "Kabupaten Sijunjung",
+      "kategori": "kabupaten",
+      "nama": "Kabupaten Sijunjung",
+      "url": "http://geoportal.sijunjung.go.id",
+      "url_csw": "http://geoportal.sijunjung.go.id/csw",
+      "status": "ERROR"
+    },
+    {
+      "kode": "1304",
+      "wilayah": "Kabupaten Tanah Datar",
+      "kategori": "kabupaten",
+      "nama": "Kabupaten Tanah Datar",
+      "url": "https://geoportal.tanahdatar.go.id",
+      "url_csw": "https://geoportal.tanahdatar.go.id/catalogue/csw",
+      "status": "OK"
+    },
+    {
+      "kode": "1305",
+      "wilayah": "Kabupaten Padang Pariaman",
+      "kategori": "kabupaten",
+      "nama": "Kabupaten Padang Pariaman",
+      "url": "http://padangpariamankab.ina-sdi.or.id",
+      "url_csw": "http://padangpariamankab.ina-sdi.or.id/csw",
+      "status": "OK"
+    },
+    {
+      "kode": "1306",
+      "wilayah": "Kabupaten Agam",
+      "kategori": "kabupaten",
+      "nama": "Kabupaten Agam",
+      "url": "http://agamkab.ina-sdi.or.id",
+      "url_csw": "http://agamkab.ina-sdi.or.id/csw",
+      "status": "OK"
+    },
+    {
+      "kode": "1307",
+      "wilayah": "Kabupaten Lima Puluh Kota",
+      "kategori": "kabupaten",
+      "nama": "Kabupaten Lima Puluh Kota",
+      "url": "https://limapuluhkotakab.ina-sdi.or.id",
+      "url_csw": "https://limapuluhkotakab.ina-sdi.or.id/csw",
+      "status": "ERROR"
+    },
+    {
+      "kode": "1308",
+      "wilayah": "Kabupaten Pasaman",
+      "kategori": "kabupaten",
+      "nama": "Kabupaten Pasaman",
+      "url": "http://pasamankab.ina-sdi.or.id",
+      "url_csw": "http://pasamankab.ina-sdi.or.id/csw",
+      "status": "OK"
+    },
+    {
+      "kode": "1309",
+      "wilayah": "Kabupaten Kepulauan Mentawai",
+      "kategori": "kabupaten",
+      "nama": "Kabupaten Kepulauan Mentawai",
+      "url": "http://mentawaikab.ina-sdi.or.id",
+      "url_csw": "http://mentawaikab.ina-sdi.or.id/csw",
+      "status": "OK"
+    },
+    {
+      "kode": "1310",
+      "wilayah": "Kabupaten Dharmasraya",
+      "kategori": "kabupaten",
+      "nama": "Kabupaten Dharmasraya",
+      "url": "https://dharmasrayakab.ina-sdi.or.id",
+      "url_csw": "https://dharmasrayakab.ina-sdi.or.id/csw",
+      "status": "OK"
+    },
+    {
+      "kode": "1311",
+      "wilayah": "Kabupaten Solok Selatan",
+      "kategori": "kabupaten",
+      "nama": "Kabupaten Solok Selatan",
+      "url": "http://solokselatankab.ina-sdi.or.id",
+      "url_csw": "http://solokselatankab.ina-sdi.or.id/csw",
+      "status": "OK"
+    },
+    {
+      "kode": "1312",
+      "wilayah": "Kabupaten Pasaman Barat",
+      "kategori": "kabupaten",
+      "nama": "Kabupaten Pasaman Barat",
+      "url": "http://geoportal.pasamanbaratkab.go.id",
+      "url_csw": "http://geoportal.pasamanbaratkab.go.id/csw",
+      "status": "ERROR"
+    },
+    {
+      "kode": "1371",
+      "wilayah": "Kota Padang",
+      "kategori": "kota",
+      "nama": "Kota Padang",
+      "url": "https://geoportal.padang.go.id",
+      "url_csw": "https://geoportal.padang.go.id/catalogue/csw",
+      "status": "OK"
+    },
+    {
+      "kode": "1372",
+      "wilayah": "Kota Solok",
+      "kategori": "kota",
+      "nama": "Kota Solok",
+      "url": "https://geoportal.solokkota.go.id",
+      "url_csw": "https://geoportal.solokkota.go.id/csw",
+      "status": "OK"
+    },
+    {
+      "kode": "1373",
+      "wilayah": "Kota Sawahlunto",
+      "kategori": "kota",
+      "nama": "Kota Sawahlunto",
+      "url": "http://sawahluntokota.ina-sdi.or.id",
+      "url_csw": "http://sawahluntokota.ina-sdi.or.id/csw",
+      "status": "OK"
+    },
+    {
+      "kode": "1374",
+      "wilayah": "Kota Padang Panjang",
+      "kategori": "kota",
+      "nama": "Kota Padang Panjang",
+      "url": "http://serambigeoportal.padangpanjang.go.id",
+      "url_csw": "http://serambigeoportal.padangpanjang.go.id/csw",
+      "status": "OK"
+    },
+    {
+      "kode": "1375",
+      "wilayah": "Kota Bukittinggi",
+      "kategori": "kota",
+      "nama": "Kota Bukittinggi",
+      "url": "https://geoportal.bukittinggikota.go.id",
+      "url_csw": "https://geoportal.bukittinggikota.go.id/catalogue/csw",
+      "status": "OK"
+    },
+    {
+      "kode": "1376",
+      "wilayah": "Kota Payakumbuh",
+      "kategori": "kota",
+      "nama": "Kota Payakumbuh",
+      "url": "https://gisportal.payakumbuhkota.go.id",
+      "url_csw": "https://gisportal.payakumbuhkota.go.id/catalogue/csw",
+      "status": "OK"
+    },
+    {
+      "kode": "1377",
+      "wilayah": "Kota Pariaman",
+      "kategori": "kota",
+      "nama": "Kota Pariaman",
+      "url": "https://pariamankota.ina-sdi.or.id",
+      "url_csw": "https://pariamankota.ina-sdi.or.id/csw",
+      "status": "ERROR"
+    },
+    {
+      "kode": "1401",
+      "wilayah": "Kabupaten Kampar",
+      "kategori": "kabupaten",
+      "nama": "Kabupaten Kampar",
+      "url": "http://geoportal.kamparkab.go.id",
+      "url_csw": "http://geoportal.kamparkab.go.id/csw",
+      "status": "OK"
+    },
+    {
+      "kode": "1402",
+      "wilayah": "Kabupaten Indragiri Hulu",
+      "kategori": "kabupaten",
+      "nama": "Kabupaten Indragiri Hulu",
+      "url": "https://indragirihulukab.ina-sdi.or.id",
+      "url_csw": "https://indragirihulukab.ina-sdi.or.id/csw",
+      "status": "ERROR"
+    },
+    {
+      "kode": "1403",
+      "wilayah": "Kabupaten Bengkalis",
+      "kategori": "kabupaten",
+      "nama": "Kabupaten Bengkalis",
+      "url": "https://bengkaliskab.ina-sdi.or.id",
+      "url_csw": "https://bengkaliskab.ina-sdi.or.id/csw",
+      "status": "ERROR"
+    },
+    {
+      "kode": "1404",
+      "wilayah": "Kabupaten Indragiri Hilir",
+      "kategori": "kabupaten",
+      "nama": "Kabupaten Indragiri Hilir",
+      "url": "http://indragirihilirkab.ina-sdi.or.id",
+      "url_csw": "http://indragirihilirkab.ina-sdi.or.id/csw",
+      "status": "OK"
+    },
+    {
+      "kode": "1405",
+      "wilayah": "Kabupaten Pelalawan",
+      "kategori": "kabupaten",
+      "nama": "Kabupaten Pelalawan",
+      "url": "http://pelalawankab.ina-sdi.or.id",
+      "url_csw": "http://pelalawankab.ina-sdi.or.id/csw",
+      "status": "OK"
+    },
+    {
+      "kode": "1406",
+      "wilayah": "Kabupaten Rokan Hulu",
+      "kategori": "kabupaten",
+      "nama": "Kabupaten Rokan Hulu",
+      "url": "http://rokanhulukab.ina-sdi.or.id",
+      "url_csw": "http://rokanhulukab.ina-sdi.or.id/csw",
+      "status": "OK"
+    },
+    {
+      "kode": "1407",
+      "wilayah": "Kabupaten Rokan Hilir",
+      "kategori": "kabupaten",
+      "nama": "Kabupaten Rokan Hilir",
+      "url": "http://rokanhilirkab.ina-sdi.or.id",
+      "url_csw": "http://rokanhilirkab.ina-sdi.or.id/csw",
+      "status": "OK"
+    },
+    {
+      "kode": "1408",
+      "wilayah": "Kabupaten Siak",
+      "kategori": "kabupaten",
+      "nama": "Kabupaten Siak",
+      "url": "https://siakkab.ina-sdi.or.id",
+      "url_csw": "https://siakkab.ina-sdi.or.id/csw",
+      "status": "ERROR"
+    },
+    {
+      "kode": "1409",
+      "wilayah": "Kabupaten Kuantan Singingi",
+      "kategori": "kabupaten",
+      "nama": "Kabupaten Kuantan Singingi",
+      "url": "http://singingikab.ina-sdi.or.id",
+      "url_csw": "http://singingikab.ina-sdi.or.id/csw",
+      "status": "OK"
+    },
+    {
+      "kode": "1410",
+      "wilayah": "Kabupaten Kepulauan Meranti",
+      "kategori": "kabupaten",
+      "nama": "Kabupaten Kepulauan Meranti",
+      "url": "http://merantikab.ina-sdi.or.id",
+      "url_csw": "http://merantikab.ina-sdi.or.id/csw",
+      "status": "OK"
+    },
+    {
+      "kode": "1471",
+      "wilayah": "Kota Pekanbaru",
+      "kategori": "kota",
+      "nama": "Kota Pekanbaru",
+      "url": "http://pekanbarukota.ina-sdi.or.id",
+      "url_csw": "http://pekanbarukota.ina-sdi.or.id/csw",
+      "status": "OK"
+    },
+    {
+      "kode": "1472",
+      "wilayah": "Kota Dumai",
+      "kategori": "kota",
+      "nama": "Kota Dumai",
+      "url": "https://dumaikota.ina-sdi.or.id",
+      "url_csw": "https://dumaikota.ina-sdi.or.id/csw",
+      "status": "ERROR"
+    },
+    {
+      "kode": "1503",
+      "wilayah": "Kabupaten Sarolangun",
+      "kategori": "kabupaten",
+      "nama": "Kabupaten Sarolangun",
+      "url": "https://geoportal.sarolangunkab.go.id",
+      "url_csw": "https://geoportal.sarolangunkab.go.id/csw",
+      "status": "OK"
+    },
+    {
+      "kode": "1504",
+      "wilayah": "Kabupaten Batanghari",
+      "kategori": "kabupaten",
+      "nama": "Kabupaten Batanghari",
+      "url": "http://batangharikab.ina-sdi.or.id",
+      "url_csw": "http://batangharikab.ina-sdi.or.id/csw",
+      "status": "OK"
+    },
+    {
+      "kode": "1571",
+      "wilayah": "Kota Jambi",
+      "kategori": "kota",
+      "nama": "Kota Jambi",
+      "url": "http://geoportal.jambikota.go.id",
+      "url_csw": "http://geoportal.jambikota.go.id/csw",
+      "status": "OK"
+    },
+    {
+      "kode": "1601",
+      "wilayah": "Kabupaten Ogan Komering Ulu",
+      "kategori": "kabupaten",
+      "nama": "Kabupaten Ogan Komering Ulu",
+      "url": "https://ogankomeringulukab.ina-sdi.or.id",
+      "url_csw": "https://ogankomeringulukab.ina-sdi.or.id/csw",
+      "status": "ERROR"
+    },
+    {
+      "kode": "1602",
+      "wilayah": "Kabupaten Ogan Komering Ilir",
+      "kategori": "kabupaten",
+      "nama": "Kabupaten Ogan Komering Ilir",
+      "url": "https://geoportal.kaboki.go.id",
+      "url_csw": "https://geoportal.kaboki.go.id/csw",
+      "status": "ERROR"
+    },
+    {
+      "kode": "1603",
+      "wilayah": "Kabupaten Muara Enim",
+      "kategori": "kabupaten",
+      "nama": "Kabupaten Muara Enim",
+      "url": "http://geoportal.muaraenimkab.go.id",
+      "url_csw": "http://geoportal.muaraenimkab.go.id/catalogue/csw",
+      "status": "ERROR"
+    },
+    {
+      "kode": "1604",
+      "wilayah": "Kabupaten Lahat",
+      "kategori": "kabupaten",
+      "nama": "Kabupaten Lahat",
+      "url": "https://geoportal.lahatkab.go.id",
+      "url_csw": "https://geoportal.lahatkab.go.id/csw",
+      "status": "OK"
+    },
+    {
+      "kode": "1605",
+      "wilayah": "Kabupaten Musi Rawas",
+      "kategori": "kabupaten",
+      "nama": "Kabupaten Musi Rawas",
+      "url": "https://musirawaskab.ina-sdi.or.id",
+      "url_csw": "https://musirawaskab.ina-sdi.or.id/csw",
+      "status": "ERROR"
+    },
+    {
+      "kode": "1606",
+      "wilayah": "Kabupaten Musi Banyuasin",
+      "kategori": "kabupaten",
+      "nama": "Kabupaten Musi Banyuasin",
+      "url": "https://geoportal.mubakab.go.id",
+      "url_csw": "https://geoportal.mubakab.go.id/csw",
+      "status": "ERROR"
+    },
+    {
+      "kode": "1607",
+      "wilayah": "Kabupaten Banyuasin",
+      "kategori": "kabupaten",
+      "nama": "Kabupaten Banyuasin",
+      "url": "https://geoportal.banyuasinkab.go.id",
+      "url_csw": "https://geoportal.banyuasinkab.go.id/csw",
+      "status": "OK"
+    },
+    {
+      "kode": "1608",
+      "wilayah": "Kabupaten Ogan Komering Ulu Timur",
+      "kategori": "kabupaten",
+      "nama": "Kabupaten Ogan Komering Ulu Timur",
+      "url": "http://geoportal.okutimurkab.go.id",
+      "url_csw": "http://geoportal.okutimurkab.go.id/csw",
+      "status": "ERROR"
+    },
+    {
+      "kode": "1609",
+      "wilayah": "Kabupaten Ogan Komering Ulu Selatan",
+      "kategori": "kabupaten",
+      "nama": "Kabupaten Ogan Komering Ulu Selatan",
+      "url": "https://okuselatankab.ina-sdi.or.id",
+      "url_csw": "https://okuselatankab.ina-sdi.or.id/csw",
+      "status": "ERROR"
+    },
+    {
+      "kode": "1610",
+      "wilayah": "Kabupaten Ogan Ilir",
+      "kategori": "kabupaten",
+      "nama": "Kabupaten Ogan Ilir",
+      "url": "https://geoportal.oganilirkab.go.id",
+      "url_csw": "https://geoportal.oganilirkab.go.id/csw",
+      "status": "OK"
+    },
+    {
+      "kode": "1611",
+      "wilayah": "Kabupaten Empat Lawang",
+      "kategori": "kabupaten",
+      "nama": "Kabupaten Empat Lawang",
+      "url": "https://empatlawangkab.ina-sdi.or.id",
+      "url_csw": "https://empatlawangkab.ina-sdi.or.id/csw",
+      "status": "OK"
+    },
+    {
+      "kode": "1612",
+      "wilayah": "Kabupaten Penukal Abab Lematang Ilir",
+      "kategori": "kabupaten",
+      "nama": "Kabupaten Penukal Abab Lematang Ilir",
+      "url": "https://palikab.ina-sdi.or.id",
+      "url_csw": "https://palikab.ina-sdi.or.id/csw",
+      "status": "OK"
+    },
+    {
+      "kode": "1613",
+      "wilayah": "Kabupaten Musi Rawas Utara",
+      "kategori": "kabupaten",
+      "nama": "Kabupaten Musi Rawas Utara",
+      "url": "https://musirawasutarakab.ina-sdi.or.id",
+      "url_csw": "https://musirawasutarakab.ina-sdi.or.id/csw",
+      "status": "ERROR"
+    },
+    {
+      "kode": "1671",
+      "wilayah": "Kota Palembang",
+      "kategori": "kota",
+      "nama": "Kota Palembang",
+      "url": "https://geoportal.palembang.go.id",
+      "url_csw": "https://geoportal.palembang.go.id/csw",
+      "status": "OK"
+    },
+    {
+      "kode": "1672",
+      "wilayah": "Kota Pagar Alam",
+      "kategori": "kota",
+      "nama": "Kota Pagar Alam",
+      "url": "https://geoportal.pagaralamkota.go.id",
+      "url_csw": "https://geoportal.pagaralamkota.go.id/csw",
+      "status": "ERROR"
+    },
+    {
+      "kode": "1673",
+      "wilayah": "Kota Lubuklinggau",
+      "kategori": "kota",
+      "nama": "Kota Lubuklinggau",
+      "url": "https://geoportal.lubuklinggaukota.go.id",
+      "url_csw": "https://geoportal.lubuklinggaukota.go.id/csw",
+      "status": "OK"
+    },
+    {
+      "kode": "1674",
+      "wilayah": "Kota Prabumulih",
+      "kategori": "kota",
+      "nama": "Kota Prabumulih",
+      "url": "https://prabumulihkota.ina-sdi.or.id",
+      "url_csw": "https://prabumulihkota.ina-sdi.or.id/csw",
+      "status": "ERROR"
+    },
+    {
+      "kode": "1701",
+      "wilayah": "Kabupaten Bengkulu Selatan",
+      "kategori": "kabupaten",
+      "nama": "Kabupaten Bengkulu Selatan",
+      "url": "https://bengkuluselatankab.ina-sdi.or.id",
+      "url_csw": "https://bengkuluselatankab.ina-sdi.or.id/csw",
+      "status": "OK"
+    },
+    {
+      "kode": "1702",
+      "wilayah": "Kabupaten Rejang Lebong",
+      "kategori": "kabupaten",
+      "nama": "Kabupaten Rejang Lebong",
+      "url": "https://geoportal.rejanglebongkab.go.id",
+      "url_csw": "https://geoportal.rejanglebongkab.go.id/csw",
+      "status": "OK"
+    },
+    {
+      "kode": "1703",
+      "wilayah": "Kabupaten Bengkulu Utara",
+      "kategori": "kabupaten",
+      "nama": "Kabupaten Bengkulu Utara",
+      "url": "https://geoportal.bengkuluutarakab.go.id",
+      "url_csw": "https://geoportal.bengkuluutarakab.go.id/csw",
+      "status": "OK"
+    },
+    {
+      "kode": "1705",
+      "wilayah": "Kabupaten Seluma",
+      "kategori": "kabupaten",
+      "nama": "Kabupaten Seluma",
+      "url": "https://geoportal.selumakab.go.id",
+      "url_csw": "https://geoportal.selumakab.go.id/csw",
+      "status": "OK"
+    },
+    {
+      "kode": "1707",
+      "wilayah": "Kabupaten Lebong",
+      "kategori": "kabupaten",
+      "nama": "Kabupaten Lebong",
+      "url": "https://lebongkab.ina-sdi.or.id",
+      "url_csw": "https://lebongkab.ina-sdi.or.id/csw",
+      "status": "OK"
+    },
+    {
+      "kode": "1709",
+      "wilayah": "Kabupaten Bengkulu Tengah",
+      "kategori": "kabupaten",
+      "nama": "Kabupaten Bengkulu Tengah",
+      "url": "https://bengkulutengahkab.ina-sdi.or.id",
+      "url_csw": "https://bengkulutengahkab.ina-sdi.or.id/csw",
+      "status": "ERROR"
+    },
+    {
+      "kode": "1801",
+      "wilayah": "Kabupaten Lampung Selatan",
+      "kategori": "kabupaten",
+      "nama": "Kabupaten Lampung Selatan",
+      "url": "https://geoportal.lampungselatankab.go.id",
+      "url_csw": "https://geoportal.lampungselatankab.go.id/csw",
+      "status": "OK"
+    },
+    {
+      "kode": "1802",
+      "wilayah": "Kabupaten Lampung Tengah",
+      "kategori": "kabupaten",
+      "nama": "Kabupaten Lampung Tengah",
+      "url": "https://lampungtengahkab.ina-sdi.or.id",
+      "url_csw": "https://lampungtengahkab.ina-sdi.or.id/csw",
+      "status": "OK"
+    },
+    {
+      "kode": "1803",
+      "wilayah": "Kabupaten Lampung Utara",
+      "kategori": "kabupaten",
+      "nama": "Kabupaten Lampung Utara",
+      "url": "https://lampungutarakab.ina-sdi.or.id",
+      "url_csw": "https://lampungutarakab.ina-sdi.or.id/csw",
+      "status": "OK"
+    },
+    {
+      "kode": "1804",
+      "wilayah": "Kabupaten Lampung Barat",
+      "kategori": "kabupaten",
+      "nama": "Kabupaten Lampung Barat",
+      "url": "http://lampungbaratkab.ina-sdi.or.id",
+      "url_csw": "http://lampungbaratkab.ina-sdi.or.id/csw",
+      "status": "OK"
+    },
+    {
+      "kode": "1805",
+      "wilayah": "Kabupaten Tulang Bawang",
+      "kategori": "kabupaten",
+      "nama": "Kabupaten Tulang Bawang",
+      "url": "https://tulangbawangkab.ina-sdi.or.id",
+      "url_csw": "https://tulangbawangkab.ina-sdi.or.id/csw",
+      "status": "ERROR"
+    },
+    {
+      "kode": "1806",
+      "wilayah": "Kabupaten Tanggamus",
+      "kategori": "kabupaten",
+      "nama": "Kabupaten Tanggamus",
+      "url": "http://tanggamus.ina-sdi.or.id",
+      "url_csw": "http://tanggamus.ina-sdi.or.id/csw",
+      "status": "OK"
+    },
+    {
+      "kode": "1807",
+      "wilayah": "Kabupaten Lampung Timur",
+      "kategori": "kabupaten",
+      "nama": "Kabupaten Lampung Timur",
+      "url": "http://lampungtimurkab.ina-sdi.or.id",
+      "url_csw": "http://lampungtimurkab.ina-sdi.or.id/csw",
+      "status": "OK"
+    },
+    {
+      "kode": "1808",
+      "wilayah": "Kabupaten Way Kanan",
+      "kategori": "kabupaten",
+      "nama": "Kabupaten Way Kanan",
+      "url": "http://waykanan.ina-sdi.or.id",
+      "url_csw": "http://waykanan.ina-sdi.or.id/csw",
+      "status": "OK"
+    },
+    {
+      "kode": "1809",
+      "wilayah": "Kabupaten Pesawaran",
+      "kategori": "kabupaten",
+      "nama": "Kabupaten Pesawaran",
+      "url": "http://pesawarankab.ina-sdi.or.id",
+      "url_csw": "http://pesawarankab.ina-sdi.or.id/csw",
+      "status": "OK"
+    },
+    {
+      "kode": "1810",
+      "wilayah": "Kabupaten Pringsewu",
+      "kategori": "kabupaten",
+      "nama": "Kabupaten Pringsewu",
+      "url": "https://pringsewukab.ina-sdi.or.id",
+      "url_csw": "https://pringsewukab.ina-sdi.or.id/csw",
+      "status": "OK"
+    },
+    {
+      "kode": "1811",
+      "wilayah": "Kabupaten Mesuji",
+      "kategori": "kabupaten",
+      "nama": "Kabupaten Mesuji",
+      "url": "https://mesujikab.ina-sdi.or.id",
+      "url_csw": "https://mesujikab.ina-sdi.or.id/csw",
+      "status": "OK"
+    },
+    {
+      "kode": "1812",
+      "wilayah": "Kabupaten Tulang Bawang Barat",
+      "kategori": "kabupaten",
+      "nama": "Kabupaten Tulang Bawang Barat",
+      "url": "https://tubaba.ina-sdi.or.id",
+      "url_csw": "https://tubaba.ina-sdi.or.id/csw",
+      "status": "OK"
+    },
+    {
+      "kode": "1813",
+      "wilayah": "Kabupaten Pesisir Barat",
+      "kategori": "kabupaten",
+      "nama": "Kabupaten Pesisir Barat",
+      "url": "https://pesisirbaratkab.ina-sdi.or.id",
+      "url_csw": "https://pesisirbaratkab.ina-sdi.or.id/csw",
+      "status": "OK"
+    },
+    {
+      "kode": "1871",
+      "wilayah": "Kota Bandar Lampung",
+      "kategori": "kota",
+      "nama": "Kota Bandar Lampung",
+      "url": "https://bandarlampungkota.ina-sdi.or.id",
+      "url_csw": "https://bandarlampungkota.ina-sdi.or.id/csw",
+      "status": "ERROR"
+    },
+    {
+      "kode": "1872",
+      "wilayah": "Kota Metro",
+      "kategori": "kota",
+      "nama": "Kota Metro",
+      "url": "https://metrokota.ina-sdi.or.id",
+      "url_csw": "https://metrokota.ina-sdi.or.id/csw",
+      "status": "OK"
+    },
+    {
+      "kode": "1901",
+      "wilayah": "Kabupaten Bangka",
+      "kategori": "kabupaten",
+      "nama": "Kabupaten Bangka",
+      "url": "https://bangka.ina-sdi.or.id",
+      "url_csw": "https://bangka.ina-sdi.or.id/csw",
+      "status": "ERROR"
+    },
+    {
+      "kode": "1902",
+      "wilayah": "Kabupaten Belitung",
+      "kategori": "kabupaten",
+      "nama": "Kabupaten Belitung",
+      "url": "https://geoportal.belitung.go.id",
+      "url_csw": "https://geoportal.belitung.go.id/catalogue/csw?SERVICE=CSW&REQUEST=GetCapabilities",
+      "status": "ERROR"
+    },
+    {
+      "kode": "1904",
+      "wilayah": "Kabupaten Bangka Tengah",
+      "kategori": "kabupaten",
+      "nama": "Kabupaten Bangka Tengah",
+      "url": "https://geoportal.bangkatengahkab.go.id",
+      "url_csw": "https://geoportal.bangkatengahkab.go.id/csw",
+      "status": "ERROR"
+    },
+    {
+      "kode": "1906",
+      "wilayah": "Kabupaten Belitung Timur",
+      "kategori": "kabupaten",
+      "nama": "Kabupaten Belitung Timur",
+      "url": "https://geoportal.beltim.go.id",
+      "url_csw": "https://geoportal.beltim.go.id/catalogue/csw?SERVICE=CSW&REQUEST=GetCapabilities",
+      "status": "OK"
+    },
+    {
+      "kode": "2103",
+      "wilayah": "Kabupaten Natuna",
+      "kategori": "kabupaten",
+      "nama": "Kabupaten Natuna",
+      "url": "http://geoportal.natunakab.go.id",
+      "url_csw": "http://geoportal.natunakab.go.id/csw",
+      "status": "ERROR"
+    },
+    {
+      "kode": "2105",
+      "wilayah": "Kabupaten Kepulauan Anambas",
+      "kategori": "kabupaten",
+      "nama": "Kabupaten Kepulauan Anambas",
+      "url": "https://anambaskab.ina-sdi.or.id",
+      "url_csw": "https://anambaskab.ina-sdi.or.id/csw",
+      "status": "ERROR"
+    },
+    {
+      "kode": "2171",
+      "wilayah": "Kota Batam",
+      "kategori": "kota",
+      "nama": "Kota Batam",
+      "url": "https://geoportal.batam.go.id",
+      "url_csw": "https://geoportal.batam.go.id/csw",
+      "status": "OK"
+    },
+    {
+      "kode": "2172",
+      "wilayah": "Kota Tanjung Pinang",
+      "kategori": "kota",
+      "nama": "Kota Tanjung Pinang",
+      "url": "http://kotatanjungpinang.ina-sdi.or.id",
+      "url_csw": "http://kotatanjungpinang.ina-sdi.or.id/csw",
+      "status": "OK"
+    },
+    {
+      "kode": "3201",
+      "wilayah": "Kabupaten Bogor",
+      "kategori": "kabupaten",
+      "nama": "Kabupaten Bogor",
+      "url": "https://geoportal.bogorkab.go.id",
+      "url_csw": "https://geokatalog.bogorkab.go.id/csw",
+      "status": "OK"
+    },
+    {
+      "kode": "3202",
+      "wilayah": "Kabupaten Sukabumi",
+      "kategori": "kabupaten",
+      "nama": "Kabupaten Sukabumi",
+      "url": "https://satupeta.sukabumikab.go.id",
+      "url_csw": "https://geonetwork.sukabumikab.go.id/geonetwork/srv/eng/csw?SERVICE=CSW&VERSION=2.0.2&REQUEST=GetCapabilities",
+      "status": "ERROR"
+    },
+    {
+      "kode": "3203",
+      "wilayah": "Kabupaten Cianjur",
+      "kategori": "kabupaten",
+      "nama": "Kabupaten Cianjur",
+      "url": "https://satupeta.cianjurkab.go.id",
+      "url_csw": "https://geonetwork.cianjurkab.go.id/geonetwork/srv/eng/csw?SERVICE=CSW&VERSION=2.0.2&REQUEST=GetCapabilities",
+      "status": "ERROR"
+    },
+    {
+      "kode": "3204",
+      "wilayah": "Kabupaten Bandung",
+      "kategori": "kabupaten",
+      "nama": "Kabupaten Bandung",
+      "url": "https://portalpalapa.bandungkab.go.id",
+      "url_csw": "https://portalpalapa.bandungkab.go.id/csw",
+      "status": "OK"
+    },
+    {
+      "kode": "3205",
+      "wilayah": "Kabupaten Garut",
+      "kategori": "kabupaten",
+      "nama": "Kabupaten Garut",
+      "url": "https://geoportal.garutkab.go.id",
+      "url_csw": "https://geoportal.garutkab.go.id/csw",
+      "status": "ERROR"
+    },
+    {
+      "kode": "3206",
+      "wilayah": "Kabupaten Tasikmalaya",
+      "kategori": "kabupaten",
+      "nama": "Kabupaten Tasikmalaya",
+      "url": "http://tasikmalayakab.ina-sdi.or.id",
+      "url_csw": "http://tasikmalayakab.ina-sdi.or.id/csw",
+      "status": "ERROR"
+    },
+    {
+      "kode": "3207",
+      "wilayah": "Kabupaten Ciamis",
+      "kategori": "kabupaten",
+      "nama": "Kabupaten Ciamis",
+      "url": "https://satupeta.ciamiskab.go.id",
+      "url_csw": "https://geonetwork.ciamiskab.go.id/geonetwork/srv/eng/csw?SERVICE=CSW&VERSION=2.0.2&REQUEST=GetCapabilities",
+      "status": "OK"
+    },
+    {
+      "kode": "3208",
+      "wilayah": "Kabupaten Kuningan",
+      "kategori": "kabupaten",
+      "nama": "Kabupaten Kuningan",
+      "url": "http://kuningankab.ina-sdi.or.id",
+      "url_csw": "http://kuningankab.ina-sdi.or.id/csw",
+      "status": "OK"
+    },
+    {
+      "kode": "3209",
+      "wilayah": "Kabupaten Cirebon",
+      "kategori": "kabupaten",
+      "nama": "Kabupaten Cirebon",
+      "url": "https://geoportal.cirebonkab.go.id",
+      "url_csw": "https://geoportal.cirebonkab.go.id/csw",
+      "status": "OK"
+    },
+    {
+      "kode": "3210",
+      "wilayah": "Kabupaten Majalengka",
+      "kategori": "kabupaten",
+      "nama": "Kabupaten Majalengka",
+      "url": "https://satupeta.majalengkakab.go.id",
+      "url_csw": "https://geonetwork.majalengkakab.go.id/geonetwork/srv/eng/csw",
+      "status": "OK"
+    },
+    {
+      "kode": "3211",
+      "wilayah": "Kabupaten Sumedang",
+      "kategori": "kabupaten",
+      "nama": "Kabupaten Sumedang",
+      "url": "https://geoportal.sumedangkab.go.id",
+      "url_csw": "https://geoportal.sumedangkab.go.id/csw",
+      "status": "ERROR"
+    },
+    {
+      "kode": "3212",
+      "wilayah": "Kabupaten Indramayu",
+      "kategori": "kabupaten",
+      "nama": "Kabupaten Indramayu",
+      "url": "http://indramayukab.ina-sdi.or.id",
+      "url_csw": "http://indramayukab.ina-sdi.or.id/csw",
+      "status": "OK"
+    },
+    {
+      "kode": "3213",
+      "wilayah": "Kabupaten Subang",
+      "kategori": "kabupaten",
+      "nama": "Kabupaten Subang",
+      "url": "https://geoportal.subang.go.id",
+      "url_csw": "https://geoportal.subang.go.id/csw",
+      "status": "OK"
+    },
+    {
+      "kode": "3214",
+      "wilayah": "Kabupaten Purwakarta",
+      "kategori": "kabupaten",
+      "nama": "Kabupaten Purwakarta",
+      "url": "https://satupeta.purwakartakab.go.id",
+      "url_csw": "https://geonetwork.purwakartakab.go.id/geonetwork/srv/eng/csw?SERVICE=CSW&VERSION= 2.0.2&REQUEST=GetCapabilities",
+      "status": "OK"
+    },
+    {
+      "kode": "3215",
+      "wilayah": "Kabupaten Karawang",
+      "kategori": "kabupaten",
+      "nama": "Kabupaten Karawang",
+      "url": "https://satupeta.karawangkab.go.id",
+      "url_csw": "https://geonetwork.karawangkab.go.id/geonetwork/srv/eng/csw?SERVICE=CSW&VERSION=2.0.2&REQUEST=GetCapabilities",
+      "status": "OK"
+    },
+    {
+      "kode": "3216",
+      "wilayah": "Kabupaten Bekasi",
+      "kategori": "kabupaten",
+      "nama": "Kabupaten Bekasi",
+      "url": "https://geoportal.bekasikab.go.id",
+      "url_csw": "https://geoportal.bekasikab.go.id/csw",
+      "status": "OK"
+    },
+    {
+      "kode": "3217",
+      "wilayah": "Kabupaten Bandung Barat",
+      "kategori": "kabupaten",
+      "nama": "Kabupaten Bandung Barat",
+      "url": "http://bandungbaratkab.ina-sdi.or.id",
+      "url_csw": "http://bandungbaratkab.ina-sdi.or.id/csw",
+      "status": "OK"
+    },
+    {
+      "kode": "3218",
+      "wilayah": "Kabupaten Pangandaran",
+      "kategori": "kabupaten",
+      "nama": "Kabupaten Pangandaran",
+      "url": "https://jigd.pangandarankab.go.id",
+      "url_csw": "https://jigd.pangandarankab.go.id/csw",
+      "status": "ERROR"
+    },
+    {
+      "kode": "3271",
+      "wilayah": "Kota Bogor",
+      "kategori": "kota",
+      "nama": "Kota Bogor",
+      "url": "https://satupeta.kotabogor.go.id",
+      "url_csw": "https://satupeta.kotabogor.go.id/geonetwork/srv/eng/csw?SERVICE=CSW&VERSION=2.0.2&REQUEST=GetCapabilities",
+      "status": "OK"
+    },
+    {
+      "kode": "3272",
+      "wilayah": "Kota Sukabumi",
+      "kategori": "kota",
+      "nama": "Kota Sukabumi",
+      "url": "http://sukabumikota.ina-sdi.or.id",
+      "url_csw": "http://sukabumikota.ina-sdi.or.id/csw",
+      "status": "OK"
+    },
+    {
+      "kode": "3273",
+      "wilayah": "Kota Bandung",
+      "kategori": "kota",
+      "nama": "Kota Bandung",
+      "url": "https://geodata.bandung.go.id",
+      "url_csw": "https://geodata.bandung.go.id/catalogue/csw?SERVICE=CSW&REQUEST=GetCapabilities",
+      "status": "OK"
+    },
+    {
+      "kode": "3274",
+      "wilayah": "Kota Cirebon",
+      "kategori": "kota",
+      "nama": "Kota Cirebon",
+      "url": "https://cirebonkota.ina-sdi.or.id",
+      "url_csw": "https://cirebonkota.ina-sdi.or.id/csw",
+      "status": "ERROR"
+    },
+    {
+      "kode": "3275",
+      "wilayah": "Kota Bekasi",
+      "kategori": "kota",
+      "nama": "Kota Bekasi",
+      "url": "https://bekasikota.ina-sdi.or.id",
+      "url_csw": "https://bekasikota.ina-sdi.or.id/csw",
+      "status": "ERROR"
+    },
+    {
+      "kode": "3276",
+      "wilayah": "Kota Depok",
+      "kategori": "kota",
+      "nama": "Kota Depok",
+      "url": "https://sig.depok.go.id",
+      "url_csw": "https://sig.depok.go.id/geonetwork/srv/eng/csw?SERVICE=CSW&VERSION=2.0.2&REQUEST=GetCapabilities",
+      "status": "OK"
+    },
+    {
+      "kode": "3277",
+      "wilayah": "Kota Cimahi",
+      "kategori": "kota",
+      "nama": "Kota Cimahi",
+      "url": "https://geoportal.cimahikota.go.id",
+      "url_csw": "https://geoportal.cimahikota.go.id/catalogue/csw",
+      "status": "OK"
+    },
+    {
+      "kode": "3278",
+      "wilayah": "Kota Tasikmalaya",
+      "kategori": "kota",
+      "nama": "Kota Tasikmalaya",
+      "url": "https://satupeta.tasikmalayakota.go.id",
+      "url_csw": "https://geonetwork.tasikmalayakota.go.id/geonetwork/srv/eng/csw?SERVICE=CSW&VERSION=2.0.2&REQUEST=GetCapabilities",
+      "status": "OK"
+    },
+    {
+      "kode": "3279",
+      "wilayah": "Kota Banjar",
+      "kategori": "kota",
+      "nama": "Kota Banjar",
+      "url": "http://banjarkota.ina-sdi.or.id",
+      "url_csw": "http://banjarkota.ina-sdi.or.id/csw",
+      "status": "OK"
+    },
+    {
+      "kode": "3301",
+      "wilayah": "Kabupaten Cilacap",
+      "kategori": "kabupaten",
+      "nama": "Kabupaten Cilacap",
+      "url": "https://geoportal.cilacapkab.go.id",
+      "url_csw": "https://geoportal.cilacapkab.go.id/csw",
+      "status": "ERROR"
+    },
+    {
+      "kode": "3302",
+      "wilayah": "Kabupaten Banyumas",
+      "kategori": "kabupaten",
+      "nama": "Kabupaten Banyumas",
+      "url": "https://geoportal.banyumaskab.go.id",
+      "url_csw": "https://geoportal.banyumaskab.go.id/csw",
+      "status": "OK"
+    },
+    {
+      "kode": "3303",
+      "wilayah": "Kabupaten Purbalingga",
+      "kategori": "kabupaten",
+      "nama": "Kabupaten Purbalingga",
+      "url": "https://geoportal.purbalinggakab.go.id",
+      "url_csw": "https://geoportal.purbalinggakab.go.id/csw",
+      "status": "OK"
+    },
+    {
+      "kode": "3304",
+      "wilayah": "Kabupaten Banjarnegara",
+      "kategori": "kabupaten",
+      "nama": "Kabupaten Banjarnegara",
+      "url": "https://satupeta.banjarnegarakab.go.id",
+      "url_csw": "https://satupeta.banjarnegarakab.go.id/csw",
+      "status": "OK"
+    },
+    {
+      "kode": "3305",
+      "wilayah": "Kabupaten Kebumen",
+      "kategori": "kabupaten",
+      "nama": "Kabupaten Kebumen",
+      "url": "https://geoportal.kebumenkab.go.id",
+      "url_csw": "https://geoportal.kebumenkab.go.id/csw",
+      "status": "OK"
+    },
+    {
+      "kode": "3306",
+      "wilayah": "Kabupaten Purworejo",
+      "kategori": "kabupaten",
+      "nama": "Kabupaten Purworejo",
+      "url": "https://geoportal.purworejokab.go.id",
+      "url_csw": "https://geoportal.purworejokab.go.id/csw",
+      "status": "ERROR"
+    },
+    {
+      "kode": "3307",
+      "wilayah": "Kabupaten Wonosobo",
+      "kategori": "kabupaten",
+      "nama": "Kabupaten Wonosobo",
+      "url": "https://wonosobokab.ina-sdi.or.id",
+      "url_csw": "https://wonosobokab.ina-sdi.or.id/csw",
+      "status": "OK"
+    },
+    {
+      "kode": "3308",
+      "wilayah": "Kabupaten Magelang",
+      "kategori": "kabupaten",
+      "nama": "Kabupaten Magelang",
+      "url": "https://geoportal.magelangkab.go.id",
+      "url_csw": "https://geoportal.magelangkab.go.id/catalogue/csw",
+      "status": "OK"
+    },
+    {
+      "kode": "3309",
+      "wilayah": "Kabupaten Boyolali",
+      "kategori": "kabupaten",
+      "nama": "Kabupaten Boyolali",
+      "url": "https://geoportal.boyolali.go.id",
+      "url_csw": "https://geoportal.boyolali.go.id/csw",
+      "status": "OK"
+    },
+    {
+      "kode": "3310",
+      "wilayah": "Kabupaten Klaten",
+      "kategori": "kabupaten",
+      "nama": "Kabupaten Klaten",
+      "url": "https://geoportal.klaten.go.id",
+      "url_csw": "https://geoportal.klaten.go.id/catalogue/csw?service=CSW&version=2.0.2&request=GetCapabilities",
+      "status": "OK"
+    },
+    {
+      "kode": "3311",
+      "wilayah": "Kabupaten Sukoharjo",
+      "kategori": "kabupaten",
+      "nama": "Kabupaten Sukoharjo",
+      "url": "https://pisda.sukoharjokab.go.id",
+      "url_csw": "https://pisda.sukoharjokab.go.id/catalogue/csw",
+      "status": "ERROR"
+    },
+    {
+      "kode": "3312",
+      "wilayah": "Kabupaten Wonogiri",
+      "kategori": "kabupaten",
+      "nama": "Kabupaten Wonogiri",
+      "url": "https://satupeta.wonogirikab.go.id",
+      "url_csw": "https://satupeta.wonogirikab.go.id/catalogue/csw",
+      "status": "OK"
+    },
+    {
+      "kode": "3313",
+      "wilayah": "Kabupaten Karanganyar",
+      "kategori": "kabupaten",
+      "nama": "Kabupaten Karanganyar",
+      "url": "https://geoportal.karanganyarkab.go.id",
+      "url_csw": "https://geoportal.karanganyarkab.go.id/csw",
+      "status": "OK"
+    },
+    {
+      "kode": "3314",
+      "wilayah": "Kabupaten Sragen",
+      "kategori": "kabupaten",
+      "nama": "Kabupaten Sragen",
+      "url": "https://satupeta.sragenkab.go.id",
+      "url_csw": "https://satupeta.sragenkab.go.id/csw",
+      "status": "OK"
+    },
+    {
+      "kode": "3315",
+      "wilayah": "Kabupaten Grobogan",
+      "kategori": "kabupaten",
+      "nama": "Kabupaten Grobogan",
+      "url": "https://grobogankab.ina-sdi.or.id",
+      "url_csw": "https://grobogankab.ina-sdi.or.id/csw",
+      "status": "OK"
+    },
+    {
+      "kode": "3316",
+      "wilayah": "Kabupaten Blora",
+      "kategori": "kabupaten",
+      "nama": "Kabupaten Blora",
+      "url": "https://geoportal.blorakab.go.id/main",
+      "url_csw": "https://geoportal.blorakab.go.id/csw",
+      "status": "ERROR"
+    },
+    {
+      "kode": "3317",
+      "wilayah": "Kabupaten Rembang",
+      "kategori": "kabupaten",
+      "nama": "Kabupaten Rembang",
+      "url": "http://rembangkab.ina-sdi.or.id",
+      "url_csw": "http://rembangkab.ina-sdi.or.id/csw",
+      "status": "OK"
+    },
+    {
+      "kode": "3318",
+      "wilayah": "Kabupaten Pati",
+      "kategori": "kabupaten",
+      "nama": "Kabupaten Pati",
+      "url": "https://geoportal.patikab.go.id",
+      "url_csw": "https://geoportal.patikab.go.id/csw",
+      "status": "OK"
+    },
+    {
+      "kode": "3319",
+      "wilayah": "Kabupaten Kudus",
+      "kategori": "kabupaten",
+      "nama": "Kabupaten Kudus",
+      "url": "https://geoportal.kuduskab.go.id",
+      "url_csw": "https://geoportal.kuduskab.go.id/csw",
+      "status": "OK"
+    },
+    {
+      "kode": "3320",
+      "wilayah": "Kabupaten Jepara",
+      "kategori": "kabupaten",
+      "nama": "Kabupaten Jepara",
+      "url": "https://geoportal.jepara.go.id",
+      "url_csw": "https://geoportal.jepara.go.id/csw",
+      "status": "OK"
+    },
+    {
+      "kode": "3321",
+      "wilayah": "Kabupaten Demak",
+      "kategori": "kabupaten",
+      "nama": "Kabupaten Demak",
+      "url": "https://satupeta.demakkab.go.id",
+      "url_csw": "https://satupeta.demakkab.go.id/csw",
+      "status": "OK"
+    },
+    {
+      "kode": "3322",
+      "wilayah": "Kabupaten Semarang",
+      "kategori": "kabupaten",
+      "nama": "Kabupaten Semarang",
+      "url": "https://gis.semarangkab.go.id",
+      "url_csw": "https://gis.semarangkab.go.id/csw",
+      "status": "OK"
+    },
+    {
+      "kode": "3323",
+      "wilayah": "Kabupaten Temanggung",
+      "kategori": "kabupaten",
+      "nama": "Kabupaten Temanggung",
+      "url": "http://geoportal.temanggungkab.go.id",
+      "url_csw": "http://geoportal.temanggungkab.go.id/catalogue/csw",
+      "status": "OK"
+    },
+    {
+      "kode": "3324",
+      "wilayah": "Kabupaten Kendal",
+      "kategori": "kabupaten",
+      "nama": "Kabupaten Kendal",
+      "url": "https://geoportal.kendalkab.go.id",
+      "url_csw": "https://geoportal.kendalkab.go.id/csw",
+      "status": "OK"
+    },
+    {
+      "kode": "3325",
+      "wilayah": "Kabupaten Batang",
+      "kategori": "kabupaten",
+      "nama": "Kabupaten Batang",
+      "url": "https://geoportal.batangkab.go.id",
+      "url_csw": "https://geoportal.batangkab.go.id/csw",
+      "status": "OK"
+    },
+    {
+      "kode": "3326",
+      "wilayah": "Kabupaten Pekalongan",
+      "kategori": "kabupaten",
+      "nama": "Kabupaten Pekalongan",
+      "url": "http://geoportal.pekalongankab.go.id",
+      "url_csw": "http://geoportal.pekalongankab.go.id/csw",
+      "status": "OK"
+    },
+    {
+      "kode": "3327",
+      "wilayah": "Kabupaten Pemalang",
+      "kategori": "kabupaten",
+      "nama": "Kabupaten Pemalang",
+      "url": "https://geoportal.pemalangkab.go.id",
+      "url_csw": "https://geoportal.pemalangkab.go.id/csw",
+      "status": "OK"
+    },
+    {
+      "kode": "3328",
+      "wilayah": "Kabupaten Tegal",
+      "kategori": "kabupaten",
+      "nama": "Kabupaten Tegal",
+      "url": "https://geoportal.tegalkab.go.id",
+      "url_csw": "https://geoportal.tegalkab.go.id/csw",
+      "status": "OK"
+    },
+    {
+      "kode": "3329",
+      "wilayah": "Kabupaten Brebes",
+      "kategori": "kabupaten",
+      "nama": "Kabupaten Brebes",
+      "url": "https://latar.brebeskab.go.id",
+      "url_csw": "https://latar.brebeskab.go.id/csw",
+      "status": "OK"
+    },
+    {
+      "kode": "3371",
+      "wilayah": "Kota Magelang",
+      "kategori": "kota",
+      "nama": "Kota Magelang",
+      "url": "https://geoportal.magelangkota.go.id",
+      "url_csw": "https://geoportal.magelangkota.go.id/catalogue/csw",
+      "status": "OK"
+    },
+    {
+      "kode": "3372",
+      "wilayah": "Kota Surakarta",
+      "kategori": "kota",
+      "nama": "Kota Surakarta",
+      "url": "https://geoportal.surakarta.go.id",
+      "url_csw": "https://geoportal.surakarta.go.id/catalogue/csw?service=CSW&version=2.0.2&request=GetCapabilities",
+      "status": "OK"
+    },
+    {
+      "kode": "3373",
+      "wilayah": "Kota Salatiga",
+      "kategori": "kota",
+      "nama": "Kota Salatiga",
+      "url": "https://geoportal.salatiga.go.id",
+      "url_csw": "https://geoportal.salatiga.go.id/csw",
+      "status": "OK"
+    },
+    {
+      "kode": "3374",
+      "wilayah": "Kota Semarang",
+      "kategori": "kota",
+      "nama": "Kota Semarang",
+      "url": "https://geoportal.semarangkota.go.id",
+      "url_csw": "https://geoportal.semarangkota.go.id/csw",
+      "status": "ERROR"
+    },
+    {
+      "kode": "3375",
+      "wilayah": "Kota Pekalongan",
+      "kategori": "kota",
+      "nama": "Kota Pekalongan",
+      "url": "https://geoportal.pekalongankota.go.id",
+      "url_csw": "https://geoportal.pekalongankota.go.id/csw",
+      "status": "ERROR"
+    },
+    {
+      "kode": "3376",
+      "wilayah": "Kota Tegal",
+      "kategori": "kota",
+      "nama": "Kota Tegal",
+      "url": "https://geoportal.tegalkota.go.id",
+      "url_csw": "https://geoportal.tegalkota.go.id/csw",
+      "status": "OK"
+    },
+    {
+      "kode": "3401",
+      "wilayah": "Kabupaten Kulon Progo",
+      "kategori": "kabupaten",
+      "nama": "Kabupaten Kulon Progo",
+      "url": "http://geoportal.kulonprogokab.go.id",
+      "url_csw": "http://geoportal.kulonprogokab.go.id/catalogue/csw",
+      "status": "OK"
+    },
+    {
+      "kode": "3402",
+      "wilayah": "Kabupaten Bantul",
+      "kategori": "kabupaten",
+      "nama": "Kabupaten Bantul",
+      "url": "https://data.bantulkab.go.id/geo",
+      "url_csw": "https://geoportal.bantulkab.go.id/catalogue/csw",
+      "status": "OK"
+    },
+    {
+      "kode": "3403",
+      "wilayah": "Kabupaten Gunungkidul",
+      "kategori": "kabupaten",
+      "nama": "Kabupaten Gunungkidul",
+      "url": "http://geoportal.gunungkidulkab.go.id",
+      "url_csw": "http://geoportal.gunungkidulkab.go.id/csw",
+      "status": "ERROR"
+    },
+    {
+      "kode": "3404",
+      "wilayah": "Kabupaten Sleman",
+      "kategori": "kabupaten",
+      "nama": "Kabupaten Sleman",
+      "url": "https://geoportal.slemankab.go.id",
+      "url_csw": "https://geoportal.slemankab.go.id/catalogue/csw",
+      "status": "OK"
+    },
+    {
+      "kode": "3471",
+      "wilayah": "Kota Yogyakarta",
+      "kategori": "kota",
+      "nama": "Kota Yogyakarta",
+      "url": "https://geoportal.jogjakota.go.id",
+      "url_csw": "https://geoportal.jogjakota.go.id/catalogue/csw?service=CSW&request=GetCapabilities",
+      "status": "OK"
+    },
+    {
+      "kode": "3501",
+      "wilayah": "Kabupaten Pacitan",
+      "kategori": "kabupaten",
+      "nama": "Kabupaten Pacitan",
+      "url": "https://geoportal.pacitankab.go.id/main",
+      "url_csw": "https://geoportal.pacitankab.go.id/csw",
+      "status": "OK"
+    },
+    {
+      "kode": "3502",
+      "wilayah": "Kabupaten Ponorogo",
+      "kategori": "kabupaten",
+      "nama": "Kabupaten Ponorogo",
+      "url": "https://geoportal.ponorogo.go.id",
+      "url_csw": "https://geoportal.ponorogo.go.id/csw",
+      "status": "OK"
+    },
+    {
+      "kode": "3503",
+      "wilayah": "Kabupaten Trenggalek",
+      "kategori": "kabupaten",
+      "nama": "Kabupaten Trenggalek",
+      "url": "http://trenggalekkab.ina-sdi.or.id",
+      "url_csw": "http://trenggalekkab.ina-sdi.or.id/csw",
+      "status": "OK"
+    },
+    {
+      "kode": "3504",
+      "wilayah": "Kabupaten Tulungagung",
+      "kategori": "kabupaten",
+      "nama": "Kabupaten Tulungagung",
+      "url": "https://gisportal.tulungagung.go.id",
+      "url_csw": "https://gisportal.tulungagung.go.id/csw",
+      "status": "OK"
+    },
+    {
+      "kode": "3505",
+      "wilayah": "Kabupaten Blitar",
+      "kategori": "kabupaten",
+      "nama": "Kabupaten Blitar",
+      "url": "https://geoportal.blitarkab.go.id",
+      "url_csw": "https://geoportal.blitarkab.go.id/csw",
+      "status": "OK"
+    },
+    {
+      "kode": "3506",
+      "wilayah": "Kabupaten Kediri",
+      "kategori": "kabupaten",
+      "nama": "Kabupaten Kediri",
+      "url": "https://geoportal.kedirikab.go.id",
+      "url_csw": "https://geoportal.kedirikab.go.id/catalogue/csw",
+      "status": "OK"
+    },
+    {
+      "kode": "3507",
+      "wilayah": "Kabupaten Malang",
+      "kategori": "kabupaten",
+      "nama": "Kabupaten Malang",
+      "url": "https://malangkab.ina-sdi.or.id",
+      "url_csw": "https://malangkab.ina-sdi.or.id/csw",
+      "status": "OK"
+    },
+    {
+      "kode": "3508",
+      "wilayah": "Kabupaten Lumajang",
+      "kategori": "kabupaten",
+      "nama": "Kabupaten Lumajang",
+      "url": "https://lumajangkab.ina-sdi.or.id",
+      "url_csw": "https://lumajangkab.ina-sdi.or.id/csw",
+      "status": "OK"
+    },
+    {
+      "kode": "3509",
+      "wilayah": "Kabupaten Jember",
+      "kategori": "kabupaten",
+      "nama": "Kabupaten Jember",
+      "url": "https://geoportal.jemberkab.go.id",
+      "url_csw": "https://geoportal.jemberkab.go.id/csw",
+      "status": "OK"
+    },
+    {
+      "kode": "3510",
+      "wilayah": "Kabupaten Banyuwangi",
+      "kategori": "kabupaten",
+      "nama": "Kabupaten Banyuwangi",
+      "url": "https://gis.banyuwangikab.go.id",
+      "url_csw": "https://gis.banyuwangikab.go.id/peta/csw",
+      "status": "OK"
+    },
+    {
+      "kode": "3511",
+      "wilayah": "Kabupaten Bondowoso",
+      "kategori": "kabupaten",
+      "nama": "Kabupaten Bondowoso",
+      "url": "https://bondowosokab.ina-sdi.or.id",
+      "url_csw": "https://bondowosokab.ina-sdi.or.id/csw",
+      "status": "ERROR"
+    },
+    {
+      "kode": "3512",
+      "wilayah": "Kabupaten Situbondo",
+      "kategori": "kabupaten",
+      "nama": "Kabupaten Situbondo",
+      "url": "https://situbondokab.ina-sdi.or.id",
+      "url_csw": "https://situbondokab.ina-sdi.or.id/csw",
+      "status": "ERROR"
+    },
+    {
+      "kode": "3513",
+      "wilayah": "Kabupaten Probolinggo",
+      "kategori": "kabupaten",
+      "nama": "Kabupaten Probolinggo",
+      "url": "https://probolinggokab.ina-sdi.or.id",
+      "url_csw": "https://probolinggokab.ina-sdi.or.id/csw",
+      "status": "OK"
+    },
+    {
+      "kode": "3514",
+      "wilayah": "Kabupaten Pasuruan",
+      "kategori": "kabupaten",
+      "nama": "Kabupaten Pasuruan",
+      "url": "https://pasuruankab.ina-sdi.or.id",
+      "url_csw": "https://pasuruankab.ina-sdi.or.id/csw",
+      "status": "OK"
+    },
+    {
+      "kode": "3515",
+      "wilayah": "Kabupaten Sidoarjo",
+      "kategori": "kabupaten",
+      "nama": "Kabupaten Sidoarjo",
+      "url": "https://geoportal.sidoarjokab.go.id",
+      "url_csw": "https://geoportal.sidoarjokab.go.id/catalogue/csw",
+      "status": "ERROR"
+    },
+    {
+      "kode": "3516",
+      "wilayah": "Kabupaten Mojokerto",
+      "kategori": "kabupaten",
+      "nama": "Kabupaten Mojokerto",
+      "url": "https://geoportal.mojokertokab.go.id",
+      "url_csw": "https://geoportal.mojokertokab.go.id/csw",
+      "status": "OK"
+    },
+    {
+      "kode": "3517",
+      "wilayah": "Kabupaten Jombang",
+      "kategori": "kabupaten",
+      "nama": "Kabupaten Jombang",
+      "url": "https://geoportal.jombangkab.go.id",
+      "url_csw": "https://geoportal.jombangkab.go.id/csw",
+      "status": "OK"
+    },
+    {
+      "kode": "3518",
+      "wilayah": "Kabupaten Nganjuk",
+      "kategori": "kabupaten",
+      "nama": "Kabupaten Nganjuk",
+      "url": "https://nganjukkab.ina-sdi.or.id",
+      "url_csw": "https://nganjukkab.ina-sdi.or.id/csw",
+      "status": "ERROR"
+    },
+    {
+      "kode": "3519",
+      "wilayah": "Kabupaten Madiun",
+      "kategori": "kabupaten",
+      "nama": "Kabupaten Madiun",
+      "url": "https://madiunkab.ina-sdi.or.id",
+      "url_csw": "https://madiunkab.ina-sdi.or.id/csw",
+      "status": "OK"
+    },
+    {
+      "kode": "3520",
+      "wilayah": "Kabupaten Magetan",
+      "kategori": "kabupaten",
+      "nama": "Kabupaten Magetan",
+      "url": "https://geoportal.magetan.go.id",
+      "url_csw": "https://geoportal.magetan.go.id/csw",
+      "status": "OK"
+    },
+    {
+      "kode": "3521",
+      "wilayah": "Kabupaten Ngawi",
+      "kategori": "kabupaten",
+      "nama": "Kabupaten Ngawi",
+      "url": "https://geoportal.ngawikab.go.id",
+      "url_csw": "https://geoportal.ngawikab.go.id/csw",
+      "status": "OK"
+    },
+    {
+      "kode": "3522",
+      "wilayah": "Kabupaten Bojonegoro",
+      "kategori": "kabupaten",
+      "nama": "Kabupaten Bojonegoro",
+      "url": "https://geoportal.bojonegorokab.go.id",
+      "url_csw": "https://geoportal.bojonegorokab.go.id/csw",
+      "status": "OK"
+    },
+    {
+      "kode": "3523",
+      "wilayah": "Kabupaten Tuban",
+      "kategori": "kabupaten",
+      "nama": "Kabupaten Tuban",
+      "url": "http://tubankab.ina-sdi.or.id",
+      "url_csw": "http://tubankab.ina-sdi.or.id/csw",
+      "status": "OK"
+    },
+    {
+      "kode": "3524",
+      "wilayah": "Kabupaten Lamongan",
+      "kategori": "kabupaten",
+      "nama": "Kabupaten Lamongan",
+      "url": "https://geoportal.lamongankab.go.id",
+      "url_csw": "https://geoportal.lamongankab.go.id/csw",
+      "status": "OK"
+    },
+    {
+      "kode": "3525",
+      "wilayah": "Kabupaten Gresik",
+      "kategori": "kabupaten",
+      "nama": "Kabupaten Gresik",
+      "url": "https://gresikkab.ina-sdi.or.id",
+      "url_csw": "https://gresikkab.ina-sdi.or.id/csw",
+      "status": "OK"
+    },
+    {
+      "kode": "3526",
+      "wilayah": "Kabupaten Bangkalan",
+      "kategori": "kabupaten",
+      "nama": "Kabupaten Bangkalan",
+      "url": "https://gerbangsettong.bangkalankab.go.id",
+      "url_csw": "https://gerbangsettong.bangkalankab.go.id/csw",
+      "status": "OK"
+    },
+    {
+      "kode": "3527",
+      "wilayah": "Kabupaten Sampang",
+      "kategori": "kabupaten",
+      "nama": "Kabupaten Sampang",
+      "url": "https://sig4ta.sampangkab.go.id",
+      "url_csw": "https://sig4ta.sampangkab.go.id/csw",
+      "status": "OK"
+    },
+    {
+      "kode": "3528",
+      "wilayah": "Kabupaten Pamekasan",
+      "kategori": "kabupaten",
+      "nama": "Kabupaten Pamekasan",
+      "url": "https://pamekasankab.ina-sdi.or.id",
+      "url_csw": "https://pamekasankab.ina-sdi.or.id/csw",
+      "status": "OK"
+    },
+    {
+      "kode": "3529",
+      "wilayah": "Kabupaten Sumenep",
+      "kategori": "kabupaten",
+      "nama": "Kabupaten Sumenep",
+      "url": "http://sumenepkab.ina-sdi.or.id",
+      "url_csw": "http://sumenepkab.ina-sdi.or.id/csw",
+      "status": "OK"
+    },
+    {
+      "kode": "3571",
+      "wilayah": "Kota Kediri",
+      "kategori": "kota",
+      "nama": "Kota Kediri",
+      "url": "http://kedirikota.ina-sdi.or.id",
+      "url_csw": "http://kedirikota.ina-sdi.or.id/csw",
+      "status": "OK"
+    },
+    {
+      "kode": "3572",
+      "wilayah": "Kota Blitar",
+      "kategori": "kota",
+      "nama": "Kota Blitar",
+      "url": "http://blitarkota.ina-sdi.or.id",
+      "url_csw": "http://blitarkota.ina-sdi.or.id/csw",
+      "status": "OK"
+    },
+    {
+      "kode": "3573",
+      "wilayah": "Kota Malang",
+      "kategori": "kota",
+      "nama": "Kota Malang",
+      "url": "https://geoportal.malangkota.go.id",
+      "url_csw": "https://geoportal.malangkota.go.id/csw",
+      "status": "OK"
+    },
+    {
+      "kode": "3574",
+      "wilayah": "Kota Probolinggo",
+      "kategori": "kota",
+      "nama": "Kota Probolinggo",
+      "url": "http://probolinggokota.ina-sdi.or.id",
+      "url_csw": "http://probolinggokota.ina-sdi.or.id/csw",
+      "status": "OK"
+    },
+    {
+      "kode": "3575",
+      "wilayah": "Kota Pasuruan",
+      "kategori": "kota",
+      "nama": "Kota Pasuruan",
+      "url": "http://pasuruankota.ina-sdi.or.id",
+      "url_csw": "http://pasuruankota.ina-sdi.or.id/csw",
+      "status": "OK"
+    },
+    {
+      "kode": "3576",
+      "wilayah": "Kota Mojokerto",
+      "kategori": "kota",
+      "nama": "Kota Mojokerto",
+      "url": "https://geoportal.mojokertokota.go.id",
+      "url_csw": "https://geoportal.mojokertokota.go.id/catalogue/csw?SERVICE=CSW&REQUEST=GetCapabilities",
+      "status": "OK"
+    },
+    {
+      "kode": "3577",
+      "wilayah": "Kota Madiun",
+      "kategori": "kota",
+      "nama": "Kota Madiun",
+      "url": "https://geospasial.madiunkota.go.id",
+      "url_csw": "https://geospasial.madiunkota.go.id/csw",
+      "status": "OK"
+    },
+    {
+      "kode": "3578",
+      "wilayah": "Kota Surabaya",
+      "kategori": "kota",
+      "nama": "Kota Surabaya",
+      "url": "https://satupeta.surabaya.go.id",
+      "url_csw": "https://satupeta.surabaya.go.id/csw",
+      "status": "OK"
+    },
+    {
+      "kode": "3579",
+      "wilayah": "Kota Batu",
+      "kategori": "kota",
+      "nama": "Kota Batu",
+      "url": "http://batukota.ina-sdi.or.id",
+      "url_csw": "http://batukota.ina-sdi.or.id/csw",
+      "status": "OK"
+    },
+    {
+      "kode": "3602",
+      "wilayah": "Kabupaten Lebak",
+      "kategori": "kabupaten",
+      "nama": "Kabupaten Lebak",
+      "url": "https://satupeta.lebakkab.go.id",
+      "url_csw": "https://geonetwork.lebakkab.go.id/geonetwork/srv/eng/csw?SERVICE=CSW&VERSION=2.0.2&REQUEST=GetCapabilities",
+      "status": "ERROR"
+    },
+    {
+      "kode": "3603",
+      "wilayah": "Kabupaten Tangerang",
+      "kategori": "kabupaten",
+      "nama": "Kabupaten Tangerang",
+      "url": "https://geomaps.tangerangkab.go.id",
+      "url_csw": "https://geomaps.tangerangkab.go.id/catalogue/csw",
+      "status": "OK"
+    },
+    {
+      "kode": "3604",
+      "wilayah": "Kabupaten Serang",
+      "kategori": "kabupaten",
+      "nama": "Kabupaten Serang",
+      "url": "https://geoportal.serangkab.go.id",
+      "url_csw": "https://geoportal.serangkab.go.id/csw",
+      "status": "ERROR"
+    },
+    {
+      "kode": "3671",
+      "wilayah": "Kota Tangerang",
+      "kategori": "kota",
+      "nama": "Kota Tangerang",
+      "url": "https://maps.tangerangkota.go.id",
+      "url_csw": "https://geoportal.tangerangkota.go.id/csw",
+      "status": "ERROR"
+    },
+    {
+      "kode": "3674",
+      "wilayah": "Kota Tangerang Selatan",
+      "kategori": "kota",
+      "nama": "Kota Tangerang Selatan",
+      "url": "https://peta.tangerangselatankota.go.id/#",
+      "url_csw": "http://tangsel.geoportal.bantenprov.go.id/csw",
+      "status": "ERROR"
+    },
+    {
+      "kode": "5102",
+      "wilayah": "Kabupaten Tabanan",
+      "kategori": "kabupaten",
+      "nama": "Kabupaten Tabanan",
+      "url": "https://tabanankab.ina-sdi.or.id",
+      "url_csw": "https://tabanankab.ina-sdi.or.id/csw",
+      "status": "ERROR"
+    },
+    {
+      "kode": "5103",
+      "wilayah": "Kabupaten Badung",
+      "kategori": "kabupaten",
+      "nama": "Kabupaten Badung",
+      "url": "http://geoportal.badungkab.go.id",
+      "url_csw": "http://geoportal.badungkab.go.id/csw",
+      "status": "ERROR"
+    },
+    {
+      "kode": "5104",
+      "wilayah": "Kabupaten Gianyar",
+      "kategori": "kabupaten",
+      "nama": "Kabupaten Gianyar",
+      "url": "https://geoportal.gianyarkab.go.id",
+      "url_csw": "https://geoportal.gianyarkab.go.id/csw",
+      "status": "OK"
+    },
+    {
+      "kode": "5107",
+      "wilayah": "Kabupaten Karangasem",
+      "kategori": "kabupaten",
+      "nama": "Kabupaten Karangasem",
+      "url": "https://karangasemkab.ina-sdi.or.id",
+      "url_csw": "https://karangasemkab.ina-sdi.or.id/csw",
+      "status": "ERROR"
+    },
+    {
+      "kode": "5108",
+      "wilayah": "Kabupaten Buleleng",
+      "kategori": "kabupaten",
+      "nama": "Kabupaten Buleleng",
+      "url": "https://bulelengkab.ina-sdi.or.id",
+      "url_csw": "https://bulelengkab.ina-sdi.or.id/csw",
+      "status": "OK"
+    },
+    {
+      "kode": "5171",
+      "wilayah": "Kota Denpasar",
+      "kategori": "kota",
+      "nama": "Kota Denpasar",
+      "url": "https://geoportal.denpasarkota.go.id",
+      "url_csw": "https://satudata.denpasarkota.go.id/csw",
+      "status": "ERROR"
+    },
+    {
+      "kode": "5201",
+      "wilayah": "Kabupaten Lombok Barat",
+      "kategori": "kabupaten",
+      "nama": "Kabupaten Lombok Barat",
+      "url": "http://lombokbaratkab.ina-sdi.or.id",
+      "url_csw": "http://lombokbaratkab.ina-sdi.or.id/csw",
+      "status": "OK"
+    },
+    {
+      "kode": "5204",
+      "wilayah": "Kabupaten Sumbawa",
+      "kategori": "kabupaten",
+      "nama": "Kabupaten Sumbawa",
+      "url": "http://geoportal.sumbawakab.go.id",
+      "url_csw": "http://geoportal.sumbawakab.go.id/csw",
+      "status": "ERROR"
+    },
+    {
+      "kode": "5206",
+      "wilayah": "Kabupaten Bima",
+      "kategori": "kabupaten",
+      "nama": "Kabupaten Bima",
+      "url": "https://bimakab.ina-sdi.or.id",
+      "url_csw": "https://bimakab.ina-sdi.or.id/csw",
+      "status": "ERROR"
+    },
+    {
+      "kode": "5207",
+      "wilayah": "Kabupaten Sumbawa Barat",
+      "kategori": "kabupaten",
+      "nama": "Kabupaten Sumbawa Barat",
+      "url": "https://geoportal.sumbawabaratkab.go.id",
+      "url_csw": "https://geoportal.sumbawabaratkab.go.id/csw",
+      "status": "OK"
+    },
+    {
+      "kode": "5208",
+      "wilayah": "Kabupaten Lombok Utara",
+      "kategori": "kabupaten",
+      "nama": "Kabupaten Lombok Utara",
+      "url": "https://lombokutarakab.ina-sdi.or.id",
+      "url_csw": "https://lombokutarakab.ina-sdi.or.id/csw",
+      "status": "OK"
+    },
+    {
+      "kode": "5272",
+      "wilayah": "Kota Bima",
+      "kategori": "kota",
+      "nama": "Kota Bima",
+      "url": "http://geoportal.bimakota.go.id",
+      "url_csw": "http://geoportal.bimakota.go.id/csw",
+      "status": "ERROR"
+    },
+    {
+      "kode": "5306",
+      "wilayah": "Kabupaten Flores Timur",
+      "kategori": "kabupaten",
+      "nama": "Kabupaten Flores Timur",
+      "url": "http://florestimurkab.ina-sdi.or.id",
+      "url_csw": "http://florestimurkab.ina-sdi.or.id/csw",
+      "status": "OK"
+    },
+    {
+      "kode": "5307",
+      "wilayah": "Kabupaten Sikka",
+      "kategori": "kabupaten",
+      "nama": "Kabupaten Sikka",
+      "url": "http://sikkakab.ina-sdi.or.id",
+      "url_csw": "http://sikkakab.ina-sdi.or.id/csw",
+      "status": "OK"
+    },
+    {
+      "kode": "5311",
+      "wilayah": "Kabupaten Sumba Timur",
+      "kategori": "kabupaten",
+      "nama": "Kabupaten Sumba Timur",
+      "url": "https://sumbatimurkab.ina-sdi.or.id/main",
+      "url_csw": "https://sumbatimurkab.ina-sdi.or.id/csw",
+      "status": "OK"
+    },
+    {
+      "kode": "5316",
+      "wilayah": "Kabupaten Nagekeo",
+      "kategori": "kabupaten",
+      "nama": "Kabupaten Nagekeo",
+      "url": "https://nagekeokab.ina-sdi.or.id",
+      "url_csw": "https://nagekeokab.ina-sdi.or.id/csw",
+      "status": "ERROR"
+    },
+    {
+      "kode": "6101",
+      "wilayah": "Kabupaten Sambas",
+      "kategori": "kabupaten",
+      "nama": "Kabupaten Sambas",
+      "url": "https://sambaskab.ina-sdi.or.id",
+      "url_csw": "https://sambaskab.ina-sdi.or.id/csw",
+      "status": "ERROR"
+    },
+    {
+      "kode": "6102",
+      "wilayah": "Kabupaten Mempawah",
+      "kategori": "kabupaten",
+      "nama": "Kabupaten Mempawah",
+      "url": "https://mempawahkab.ina-sdi.or.id",
+      "url_csw": "https://mempawahkab.ina-sdi.or.id/csw",
+      "status": "OK"
+    },
+    {
+      "kode": "6103",
+      "wilayah": "Kabupaten Sanggau",
+      "kategori": "kabupaten",
+      "nama": "Kabupaten Sanggau",
+      "url": "https://sanggaukab.ina-sdi.or.id",
+      "url_csw": "https://sanggaukab.ina-sdi.or.id/csw",
+      "status": "OK"
+    },
+    {
+      "kode": "6104",
+      "wilayah": "Kabupaten Ketapang",
+      "kategori": "kabupaten",
+      "nama": "Kabupaten Ketapang",
+      "url": "https://ketapangkab.ina-sdi.or.id",
+      "url_csw": "https://ketapangkab.ina-sdi.or.id/csw",
+      "status": "ERROR"
+    },
+    {
+      "kode": "6105",
+      "wilayah": "Kabupaten Sintang",
+      "kategori": "kabupaten",
+      "nama": "Kabupaten Sintang",
+      "url": "https://sintangkab.ina-sdi.or.id",
+      "url_csw": "https://sintangkab.ina-sdi.or.id/csw",
+      "status": "ERROR"
+    },
+    {
+      "kode": "6106",
+      "wilayah": "Kabupaten Kapuas Hulu",
+      "kategori": "kabupaten",
+      "nama": "Kabupaten Kapuas Hulu",
+      "url": "https://kapuashulukab.ina-sdi.or.id",
+      "url_csw": "https://kapuashulukab.ina-sdi.or.id/csw",
+      "status": "ERROR"
+    },
+    {
+      "kode": "6107",
+      "wilayah": "Kabupaten Bengkayang",
+      "kategori": "kabupaten",
+      "nama": "Kabupaten Bengkayang",
+      "url": "https://bengkayangkab.ina-sdi.or.id",
+      "url_csw": "https://bengkayangkab.ina-sdi.or.id/csw",
+      "status": "OK"
+    },
+    {
+      "kode": "6108",
+      "wilayah": "Kabupaten Landak",
+      "kategori": "kabupaten",
+      "nama": "Kabupaten Landak",
+      "url": "https://landakkab.ina-sdi.or.id",
+      "url_csw": "https://landakkab.ina-sdi.or.id/csw",
+      "status": "ERROR"
+    },
+    {
+      "kode": "6109",
+      "wilayah": "Kabupaten Sekadau",
+      "kategori": "kabupaten",
+      "nama": "Kabupaten Sekadau",
+      "url": "https://sekadaukab.ina-sdi.or.id",
+      "url_csw": "https://sekadaukab.ina-sdi.or.id/csw",
+      "status": "ERROR"
+    },
+    {
+      "kode": "6110",
+      "wilayah": "Kabupaten Melawi",
+      "kategori": "kabupaten",
+      "nama": "Kabupaten Melawi",
+      "url": "https://melawikab.ina-sdi.or.id",
+      "url_csw": "https://melawikab.ina-sdi.or.id/csw",
+      "status": "ERROR"
+    },
+    {
+      "kode": "6111",
+      "wilayah": "Kabupaten Kayong Utara",
+      "kategori": "kabupaten",
+      "nama": "Kabupaten Kayong Utara",
+      "url": "https://kayongutarakab.ina-sdi.or.id",
+      "url_csw": "https://kayongutarakab.ina-sdi.or.id/csw",
+      "status": "OK"
+    },
+    {
+      "kode": "6112",
+      "wilayah": "Kabupaten Kubu Raya",
+      "kategori": "kabupaten",
+      "nama": "Kabupaten Kubu Raya",
+      "url": "https://geoportal.kuburaya.go.id/#",
+      "url_csw": "https://geoportal.kuburaya.go.id/catalogue/csw",
+      "status": "ERROR"
+    },
+    {
+      "kode": "6171",
+      "wilayah": "Kota Pontianak",
+      "kategori": "kota",
+      "nama": "Kota Pontianak",
+      "url": "https://geoportal.pontianak.go.id",
+      "url_csw": "https://geoportal.pontianak.go.id/catalogue/csw?SERVICE=CSW&REQUEST=GetCapabilities",
+      "status": "OK"
+    },
+    {
+      "kode": "6172",
+      "wilayah": "Kota Singkawang",
+      "kategori": "kota",
+      "nama": "Kota Singkawang",
+      "url": "https://singkawangkota.ina-sdi.or.id",
+      "url_csw": "https://singkawangkota.ina-sdi.or.id/csw",
+      "status": "OK"
+    },
+    {
+      "kode": "6201",
+      "wilayah": "Kabupaten Kotawaringin Barat",
+      "kategori": "kabupaten",
+      "nama": "Kabupaten Kotawaringin Barat",
+      "url": "https://geoportal.kotawaringinbaratkab.go.id",
+      "url_csw": "https://geoportal.kotawaringinbaratkab.go.id/csw",
+      "status": "ERROR"
+    },
+    {
+      "kode": "6202",
+      "wilayah": "Kabupaten Kotawaringin Timur",
+      "kategori": "kabupaten",
+      "nama": "Kabupaten Kotawaringin Timur",
+      "url": "https://geoportal.kotimkab.go.id",
+      "url_csw": "https://geoportal.kotimkab.go.id/catalogue/csw?SERVICE=CSW&REQUEST=GetCapabilities",
+      "status": "OK"
+    },
+    {
+      "kode": "6203",
+      "wilayah": "Kabupaten Kapuas",
+      "kategori": "kabupaten",
+      "nama": "Kabupaten Kapuas",
+      "url": "https://kapuaskab.ina-sdi.or.id",
+      "url_csw": "https://kapuaskab.ina-sdi.or.id/csw",
+      "status": "OK"
+    },
+    {
+      "kode": "6204",
+      "wilayah": "Kabupaten Barito Selatan",
+      "kategori": "kabupaten",
+      "nama": "Kabupaten Barito Selatan",
+      "url": "http://baritoselatankab.ina-sdi.or.id",
+      "url_csw": "http://baritoselatankab.ina-sdi.or.id/csw",
+      "status": "OK"
+    },
+    {
+      "kode": "6205",
+      "wilayah": "Kabupaten Barito Utara",
+      "kategori": "kabupaten",
+      "nama": "Kabupaten Barito Utara",
+      "url": "http://baritoutarakab.ina-sdi.or.id",
+      "url_csw": "http://baritoutarakab.ina-sdi.or.id/csw",
+      "status": "OK"
+    },
+    {
+      "kode": "6206",
+      "wilayah": "Kabupaten Katingan",
+      "kategori": "kabupaten",
+      "nama": "Kabupaten Katingan",
+      "url": "http://katingankab.ina-sdi.or.id",
+      "url_csw": "http://katingankab.ina-sdi.or.id/csw",
+      "status": "OK"
+    },
+    {
+      "kode": "6207",
+      "wilayah": "Kabupaten Seruyan",
+      "kategori": "kabupaten",
+      "nama": "Kabupaten Seruyan",
+      "url": "http://seruyankab.ina-sdi.or.id",
+      "url_csw": "http://seruyankab.ina-sdi.or.id/csw",
+      "status": "OK"
+    },
+    {
+      "kode": "6208",
+      "wilayah": "Kabupaten Sukamara",
+      "kategori": "kabupaten",
+      "nama": "Kabupaten Sukamara",
+      "url": "http://sukamarakab.ina-sdi.or.id",
+      "url_csw": "http://sukamarakab.ina-sdi.or.id/csw",
+      "status": "OK"
+    },
+    {
+      "kode": "6209",
+      "wilayah": "Kabupaten Lamandau",
+      "kategori": "kabupaten",
+      "nama": "Kabupaten Lamandau",
+      "url": "https://lamandaukab.ina-sdi.or.id",
+      "url_csw": "https://lamandaukab.ina-sdi.or.id/csw",
+      "status": "OK"
+    },
+    {
+      "kode": "6210",
+      "wilayah": "Kabupaten Gunung Mas",
+      "kategori": "kabupaten",
+      "nama": "Kabupaten Gunung Mas",
+      "url": "http://gunungmaskab.ina-sdi.or.id",
+      "url_csw": "http://gunungmaskab.ina-sdi.or.id/csw",
+      "status": "OK"
+    },
+    {
+      "kode": "6211",
+      "wilayah": "Kabupaten Pulang Pisau",
+      "kategori": "kabupaten",
+      "nama": "Kabupaten Pulang Pisau",
+      "url": "http://pulangpisaukab.ina-sdi.or.id",
+      "url_csw": "http://pulangpisaukab.ina-sdi.or.id/csw",
+      "status": "OK"
+    },
+    {
+      "kode": "6212",
+      "wilayah": "Kabupaten Murung Raya",
+      "kategori": "kabupaten",
+      "nama": "Kabupaten Murung Raya",
+      "url": "http://murungrayakab.ina-sdi.or.id",
+      "url_csw": "http://murungrayakab.ina-sdi.or.id/csw",
+      "status": "OK"
+    },
+    {
+      "kode": "6213",
+      "wilayah": "Kabupaten Barito Timur",
+      "kategori": "kabupaten",
+      "nama": "Kabupaten Barito Timur",
+      "url": "http://baritotimurkab.ina-sdi.or.id",
+      "url_csw": "http://baritotimurkab.ina-sdi.or.id/csw",
+      "status": "OK"
+    },
+    {
+      "kode": "6271",
+      "wilayah": "Kota Palangka Raya",
+      "kategori": "kota",
+      "nama": "Kota Palangka Raya",
+      "url": "http://palangkarayakota.ina-sdi.or.id",
+      "url_csw": "http://palangkarayakota.ina-sdi.or.id/csw",
+      "status": "OK"
+    },
+    {
+      "kode": "6301",
+      "wilayah": "Kabupaten Tanah Laut",
+      "kategori": "kabupaten",
+      "nama": "Kabupaten Tanah Laut",
+      "url": "http://tanahlautkab.ina-sdi.or.id",
+      "url_csw": "http://tanahlautkab.ina-sdi.or.id/csw",
+      "status": "OK"
+    },
+    {
+      "kode": "6302",
+      "wilayah": "Kabupaten Kotabaru",
+      "kategori": "kabupaten",
+      "nama": "Kabupaten Kotabaru",
+      "url": "https://geoportal.kotabarukab.go.id",
+      "url_csw": "https://geoportal.kotabarukab.go.id/csw",
+      "status": "OK"
+    },
+    {
+      "kode": "6303",
+      "wilayah": "Kabupaten Banjar",
+      "kategori": "kabupaten",
+      "nama": "Kabupaten Banjar",
+      "url": "https://geoportal.banjarkab.go.id",
+      "url_csw": "https://geoportal.banjarkab.go.id/geoserver/csw",
+      "status": "OK"
+    },
+    {
+      "kode": "6304",
+      "wilayah": "Kabupaten Barito Kuala",
+      "kategori": "kabupaten",
+      "nama": "Kabupaten Barito Kuala",
+      "url": "https://baritokualakab.ina-sdi.or.id",
+      "url_csw": "https://baritokualakab.ina-sdi.or.id/csw",
+      "status": "ERROR"
+    },
+    {
+      "kode": "6305",
+      "wilayah": "Kabupaten Tapin",
+      "kategori": "kabupaten",
+      "nama": "Kabupaten Tapin",
+      "url": "http://tapinkab.ina-sdi.or.id",
+      "url_csw": "http://tapinkab.ina-sdi.or.id/csw",
+      "status": "OK"
+    },
+    {
+      "kode": "6306",
+      "wilayah": "Kabupaten Hulu Sungai Selatan",
+      "kategori": "kabupaten",
+      "nama": "Kabupaten Hulu Sungai Selatan",
+      "url": "https://geoportal.hulusungaiselatankab.go.id",
+      "url_csw": "https://geoportal.hulusungaiselatankab.go.id/csw",
+      "status": "OK"
+    },
+    {
+      "kode": "6307",
+      "wilayah": "Kabupaten Hulu Sungai Tengah",
+      "kategori": "kabupaten",
+      "nama": "Kabupaten Hulu Sungai Tengah",
+      "url": "https://geoportal.hstkab.go.id/WebPortal",
+      "url_csw": "https://geoportal.hstkab.go.id/geoserver/csw",
+      "status": "ERROR"
+    },
+    {
+      "kode": "6308",
+      "wilayah": "Kabupaten Hulu Sungai Utara",
+      "kategori": "kabupaten",
+      "nama": "Kabupaten Hulu Sungai Utara",
+      "url": "https://geoportal.hsu.go.id",
+      "url_csw": "https://geoportal.hsu.go.id/csw",
+      "status": "ERROR"
+    },
+    {
+      "kode": "6309",
+      "wilayah": "Kabupaten Tabalong",
+      "kategori": "kabupaten",
+      "nama": "Kabupaten Tabalong",
+      "url": "https://geoportal.tabalongkab.go.id",
+      "url_csw": "https://geoportal.tabalongkab.go.id/csw/?service=CSW&version=2.0.2&request=GetCapabilities",
+      "status": "OK"
+    },
+    {
+      "kode": "6310",
+      "wilayah": "Kabupaten Tanah Bumbu",
+      "kategori": "kabupaten",
+      "nama": "Kabupaten Tanah Bumbu",
+      "url": "https://geoportal.tanahbumbukab.go.id",
+      "url_csw": "https://geoportal.tanahbumbukab.go.id/geoserver/csw?SERVICE=CSW&VERSION=2.0.2&REQUEST=GetCapabilities",
+      "status": "OK"
+    },
+    {
+      "kode": "6311",
+      "wilayah": "Kabupaten Balangan",
+      "kategori": "kabupaten",
+      "nama": "Kabupaten Balangan",
+      "url": "http://geoportal.balangankab.go.id",
+      "url_csw": "http://geoportal.balangankab.go.id/csw",
+      "status": "ERROR"
+    },
+    {
+      "kode": "6371",
+      "wilayah": "Kota Banjarmasin",
+      "kategori": "kota",
+      "nama": "Kota Banjarmasin",
+      "url": "https://geoportal.banjarmasinkota.go.id",
+      "url_csw": "https://geoportal.banjarmasinkota.go.id/geoserver/csw",
+      "status": "OK"
+    },
+    {
+      "kode": "6372",
+      "wilayah": "Kota Banjarbaru",
+      "kategori": "kota",
+      "nama": "Kota Banjarbaru",
+      "url": "https://banjarbarukota.ina-sdi.or.id",
+      "url_csw": "https://banjarbarukota.ina-sdi.or.id/csw",
+      "status": "OK"
+    },
+    {
+      "kode": "6401",
+      "wilayah": "Kabupaten Paser",
+      "kategori": "kabupaten",
+      "nama": "Kabupaten Paser",
+      "url": "https://geoportal.paserkab.go.id",
+      "url_csw": "https://geoportal.paserkab.go.id/csw",
+      "status": "ERROR"
+    },
+    {
+      "kode": "6402",
+      "wilayah": "Kabupaten Kutai Kartanegara",
+      "kategori": "kabupaten",
+      "nama": "Kabupaten Kutai Kartanegara",
+      "url": "https://palapa.kukarkab.go.id",
+      "url_csw": "https://palapa.kukarkab.go.id/csw",
+      "status": "OK"
+    },
+    {
+      "kode": "6403",
+      "wilayah": "Kabupaten Berau",
+      "kategori": "kabupaten",
+      "nama": "Kabupaten Berau",
+      "url": "https://geoportal.beraukab.go.id",
+      "url_csw": "https://geoportal.beraukab.go.id/catalogue/csw",
+      "status": "OK"
+    },
+    {
+      "kode": "6407",
+      "wilayah": "Kabupaten Kutai Barat",
+      "kategori": "kabupaten",
+      "nama": "Kabupaten Kutai Barat",
+      "url": "https://kutaibaratkab.ina-sdi.or.id",
+      "url_csw": "https://kutaibaratkab.ina-sdi.or.id/csw",
+      "status": "OK"
+    },
+    {
+      "kode": "6408",
+      "wilayah": "Kabupaten Kutai Timur",
+      "kategori": "kabupaten",
+      "nama": "Kabupaten Kutai Timur",
+      "url": "https://jigd.kutaitimurkab.go.id",
+      "url_csw": "https://jigd.kutaitimurkab.go.id/catalogue/csw",
+      "status": "OK"
+    },
+    {
+      "kode": "6409",
+      "wilayah": "Kabupaten Penajam Paser Utara",
+      "kategori": "kabupaten",
+      "nama": "Kabupaten Penajam Paser Utara",
+      "url": "http://geoportal.penajamkab.go.id",
+      "url_csw": "http://geoportal.penajamkab.go.id/catalogue/csw",
+      "status": "OK"
+    },
+    {
+      "kode": "6411",
+      "wilayah": "Kabupaten Mahakam Ulu",
+      "kategori": "kabupaten",
+      "nama": "Kabupaten Mahakam Ulu",
+      "url": "https://geoportal.mahakamulukab.go.id",
+      "url_csw": "https://katalog-geoportal.mahakamulukab.go.id/geonetwork/srv/eng/csw",
+      "status": "ERROR"
+    },
+    {
+      "kode": "6471",
+      "wilayah": "Kota Balikpapan",
+      "kategori": "kota",
+      "nama": "Kota Balikpapan",
+      "url": "https://geonode.balikpapan.go.id",
+      "url_csw": "https://geonode.balikpapan.go.id/catalogue/csw",
+      "status": "OK"
+    },
+    {
+      "kode": "6472",
+      "wilayah": "Kota Samarinda",
+      "kategori": "kota",
+      "nama": "Kota Samarinda",
+      "url": "https://geoportal.samarindakota.go.id",
+      "url_csw": "https://geonetwork-geoportal.samarindakota.go.id/srv/eng/csw?SERVICE=CSW&VERSION=2.0.2&REQUEST=GetCapabilities",
+      "status": "ERROR"
+    },
+    {
+      "kode": "6474",
+      "wilayah": "Kota Bontang",
+      "kategori": "kota",
+      "nama": "Kota Bontang",
+      "url": "https://geoportal.bontangkota.go.id",
+      "url_csw": "https://geoportal.bontangkota.go.id/catalogue/csw?service=CSW&version=2.0.2&request=GetCapabilities",
+      "status": "OK"
+    },
+    {
+      "kode": "6501",
+      "wilayah": "Kabupaten Bulungan",
+      "kategori": "kabupaten",
+      "nama": "Kabupaten Bulungan",
+      "url": "https://geoportal.bulungan.go.id",
+      "url_csw": "https://geoportal.bulungan.go.id/catalogue/csw",
+      "status": "ERROR"
+    },
+    {
+      "kode": "6502",
+      "wilayah": "Kabupaten Malinau",
+      "kategori": "kabupaten",
+      "nama": "Kabupaten Malinau",
+      "url": "https://malinaukab.ina-sdi.or.id",
+      "url_csw": "https://malinaukab.ina-sdi.or.id/csw",
+      "status": "ERROR"
+    },
+    {
+      "kode": "6503",
+      "wilayah": "Kabupaten Nunukan",
+      "kategori": "kabupaten",
+      "nama": "Kabupaten Nunukan",
+      "url": "https://nunukankab.ina-sdi.or.id",
+      "url_csw": "https://nunukankab.ina-sdi.or.id/csw",
+      "status": "OK"
+    },
+    {
+      "kode": "6571",
+      "wilayah": "Kota Tarakan",
+      "kategori": "kota",
+      "nama": "Kota Tarakan",
+      "url": "http://tarakankota.ina-sdi.or.id",
+      "url_csw": "http://tarakankota.ina-sdi.or.id/csw",
+      "status": "OK"
+    },
+    {
+      "kode": "7101",
+      "wilayah": "Kabupaten Bolaang Mongondow",
+      "kategori": "kabupaten",
+      "nama": "Kabupaten Bolaang Mongondow",
+      "url": "http://bolmongkab.ina-sdi.or.id",
+      "url_csw": "http://bolmongkab.ina-sdi.or.id/csw",
+      "status": "OK"
+    },
+    {
+      "kode": "7106",
+      "wilayah": "Kabupaten Minahasa Utara",
+      "kategori": "kabupaten",
+      "nama": "Kabupaten Minahasa Utara",
+      "url": "http://minut.ina-sdi.or.id",
+      "url_csw": "http://minut.ina-sdi.or.id/csw",
+      "status": "OK"
+    },
+    {
+      "kode": "7107",
+      "wilayah": "Kabupaten Minahasa Tenggara",
+      "kategori": "kabupaten",
+      "nama": "Kabupaten Minahasa Tenggara",
+      "url": "https://geoportal.mitrakab.go.id",
+      "url_csw": "https://geoportal.mitrakab.go.id/csw",
+      "status": "OK"
+    },
+    {
+      "kode": "7171",
+      "wilayah": "Kota Manado",
+      "kategori": "kota",
+      "nama": "Kota Manado",
+      "url": "https://geoportal.manadokota.go.id",
+      "url_csw": "https://geoportal.manadokota.go.id/catalogue/csw",
+      "status": "ERROR"
+    },
+    {
+      "kode": "7174",
+      "wilayah": "Kota Kotamobagu",
+      "kategori": "kota",
+      "nama": "Kota Kotamobagu",
+      "url": "http://kotamobagukota.ina-sdi.or.id",
+      "url_csw": "http://kotamobagukota.ina-sdi.or.id/csw",
+      "status": "OK"
+    },
+    {
+      "kode": "7201",
+      "wilayah": "Kabupaten Banggai",
+      "kategori": "kabupaten",
+      "nama": "Kabupaten Banggai",
+      "url": "https://banggaikab.ina-sdi.or.id",
+      "url_csw": "https://banggaikab.ina-sdi.or.id/csw",
+      "status": "ERROR"
+    },
+    {
+      "kode": "7206",
+      "wilayah": "Kabupaten Morowali",
+      "kategori": "kabupaten",
+      "nama": "Kabupaten Morowali",
+      "url": "https://geoportal.morowalikab.go.id",
+      "url_csw": "https://geoportal.morowalikab.go.id/csw",
+      "status": "ERROR"
+    },
+    {
+      "kode": "7207",
+      "wilayah": "Kabupaten Banggai Kepulauan",
+      "kategori": "kabupaten",
+      "nama": "Kabupaten Banggai Kepulauan",
+      "url": "http://banggaikep.ina-sdi.or.id",
+      "url_csw": "http://banggaikep.ina-sdi.or.id/csw",
+      "status": "OK"
+    },
+    {
+      "kode": "7208",
+      "wilayah": "Kabupaten Parigi Moutong",
+      "kategori": "kabupaten",
+      "nama": "Kabupaten Parigi Moutong",
+      "url": "https://parigimoutongkab.ina-sdi.or.id",
+      "url_csw": "https://parigimoutongkab.ina-sdi.or.id/csw",
+      "status": "OK"
+    },
+    {
+      "kode": "7209",
+      "wilayah": "Kabupaten Tojo Una Una",
+      "kategori": "kabupaten",
+      "nama": "Kabupaten Tojo Una Una",
+      "url": "http://tojounaunakab.ina-sdi.or.id",
+      "url_csw": "http://tojounaunakab.ina-sdi.or.id/csw",
+      "status": "OK"
+    },
+    {
+      "kode": "7210",
+      "wilayah": "Kabupaten Sigi",
+      "kategori": "kabupaten",
+      "nama": "Kabupaten Sigi",
+      "url": "http://sigikab.ina-sdi.or.id",
+      "url_csw": "http://sigikab.ina-sdi.or.id/csw",
+      "status": "OK"
+    },
+    {
+      "kode": "7211",
+      "wilayah": "Kabupaten Banggai Laut",
+      "kategori": "kabupaten",
+      "nama": "Kabupaten Banggai Laut",
+      "url": "http://banggailautkab.ina-sdi.or.id",
+      "url_csw": "http://banggailautkab.ina-sdi.or.id/csw",
+      "status": "ERROR"
+    },
+    {
+      "kode": "7271",
+      "wilayah": "Kota Palu",
+      "kategori": "kota",
+      "nama": "Kota Palu",
+      "url": "https://palukota.ina-sdi.or.id/main",
+      "url_csw": "https://palukota.ina-sdi.or.id/csw",
+      "status": "OK"
+    },
+    {
+      "kode": "7301",
+      "wilayah": "Kabupaten Kepulauan Selayar",
+      "kategori": "kabupaten",
+      "nama": "Kabupaten Kepulauan Selayar",
+      "url": "https://selayarkab.ina-sdi.or.id",
+      "url_csw": "https://selayarkab.ina-sdi.or.id/csw",
+      "status": "ERROR"
+    },
+    {
+      "kode": "7302",
+      "wilayah": "Kabupaten Bulukumba",
+      "kategori": "kabupaten",
+      "nama": "Kabupaten Bulukumba",
+      "url": "https://bulukumbakab.ina-sdi.or.id",
+      "url_csw": "https://bulukumbakab.ina-sdi.or.id/csw",
+      "status": "ERROR"
+    },
+    {
+      "kode": "7303",
+      "wilayah": "Kabupaten Bantaeng",
+      "kategori": "kabupaten",
+      "nama": "Kabupaten Bantaeng",
+      "url": "https://bantaengkab.ina-sdi.or.id",
+      "url_csw": "https://bantaengkab.ina-sdi.or.id/csw",
+      "status": "ERROR"
+    },
+    {
+      "kode": "7304",
+      "wilayah": "Kabupaten Jeneponto",
+      "kategori": "kabupaten",
+      "nama": "Kabupaten Jeneponto",
+      "url": "https://jenepontokab.ina-sdi.or.id",
+      "url_csw": "https://jenepontokab.ina-sdi.or.id/csw",
+      "status": "ERROR"
+    },
+    {
+      "kode": "7305",
+      "wilayah": "Kabupaten Takalar",
+      "kategori": "kabupaten",
+      "nama": "Kabupaten Takalar",
+      "url": "http://takalarkab.ina-sdi.or.id",
+      "url_csw": "http://takalarkab.ina-sdi.or.id/csw",
+      "status": "OK"
+    },
+    {
+      "kode": "7307",
+      "wilayah": "Kabupaten Sinjai",
+      "kategori": "kabupaten",
+      "nama": "Kabupaten Sinjai",
+      "url": "https://geoportal.sinjaikab.go.id",
+      "url_csw": "https://geoportal.sinjaikab.go.id/csw",
+      "status": "OK"
+    },
+    {
+      "kode": "7308",
+      "wilayah": "Kabupaten Bone",
+      "kategori": "kabupaten",
+      "nama": "Kabupaten Bone",
+      "url": "https://bone.ina-sdi.or.id",
+      "url_csw": "https://bone.ina-sdi.or.id/csw",
+      "status": "OK"
+    },
+    {
+      "kode": "7309",
+      "wilayah": "Kabupaten Maros",
+      "kategori": "kabupaten",
+      "nama": "Kabupaten Maros",
+      "url": "https://maroskab.ina-sdi.or.id",
+      "url_csw": "https://maroskab.ina-sdi.or.id/csw",
+      "status": "ERROR"
+    },
+    {
+      "kode": "7310",
+      "wilayah": "Kabupaten Pangkajene dan Kepulauan",
+      "kategori": "kabupaten",
+      "nama": "Kabupaten Pangkajene dan Kepulauan",
+      "url": "https://pangkepkab.ina-sdi.or.id",
+      "url_csw": "https://pangkepkab.ina-sdi.or.id/csw",
+      "status": "ERROR"
+    },
+    {
+      "kode": "7312",
+      "wilayah": "Kabupaten Soppeng",
+      "kategori": "kabupaten",
+      "nama": "Kabupaten Soppeng",
+      "url": "http://geoportal.soppeng.go.id",
+      "url_csw": "http://geoportal.soppeng.go.id/csw",
+      "status": "OK"
+    },
+    {
+      "kode": "7313",
+      "wilayah": "Kabupaten Wajo",
+      "kategori": "kabupaten",
+      "nama": "Kabupaten Wajo",
+      "url": "https://geoportal.wajokab.go.id",
+      "url_csw": "https://geoportal.wajokab.go.id/csw",
+      "status": "ERROR"
+    },
+    {
+      "kode": "7314",
+      "wilayah": "Kabupaten Sidenreng Rappang",
+      "kategori": "kabupaten",
+      "nama": "Kabupaten Sidenreng Rappang",
+      "url": "http://sidrapkab.ina-sdi.or.id",
+      "url_csw": "http://sidrapkab.ina-sdi.or.id/csw",
+      "status": "OK"
+    },
+    {
+      "kode": "7315",
+      "wilayah": "Kabupaten Pinrang",
+      "kategori": "kabupaten",
+      "nama": "Kabupaten Pinrang",
+      "url": "https://geoportal.pinrangkab.go.id",
+      "url_csw": "https://geoportal.pinrangkab.go.id/csw",
+      "status": "ERROR"
+    },
+    {
+      "kode": "7316",
+      "wilayah": "Kabupaten Enrekang",
+      "kategori": "kabupaten",
+      "nama": "Kabupaten Enrekang",
+      "url": "http://enrekangkab.ina-sdi.or.id",
+      "url_csw": "http://enrekangkab.ina-sdi.or.id/csw",
+      "status": "OK"
+    },
+    {
+      "kode": "7317",
+      "wilayah": "Kabupaten Luwu",
+      "kategori": "kabupaten",
+      "nama": "Kabupaten Luwu",
+      "url": "https://geoportal.luwukab.go.id",
+      "url_csw": "https://geoportal.luwukab.go.id/catalogue/csw",
+      "status": "OK"
+    },
+    {
+      "kode": "7318",
+      "wilayah": "Kabupaten Tana Toraja",
+      "kategori": "kabupaten",
+      "nama": "Kabupaten Tana Toraja",
+      "url": "https://tanatorajakab.ina-sdi.or.id",
+      "url_csw": "https://tanatorajakab.ina-sdi.or.id/csw",
+      "status": "ERROR"
+    },
+    {
+      "kode": "7322",
+      "wilayah": "Kabupaten Luwu Utara",
+      "kategori": "kabupaten",
+      "nama": "Kabupaten Luwu Utara",
+      "url": "https://luwuutarakab.ina-sdi.or.id",
+      "url_csw": "https://luwuutarakab.ina-sdi.or.id/csw",
+      "status": "ERROR"
+    },
+    {
+      "kode": "7324",
+      "wilayah": "Kabupaten Luwu Timur",
+      "kategori": "kabupaten",
+      "nama": "Kabupaten Luwu Timur",
+      "url": "http://luwutimurkab.ina-sdi.or.id",
+      "url_csw": "http://luwutimurkab.ina-sdi.or.id/csw",
+      "status": "OK"
+    },
+    {
+      "kode": "7326",
+      "wilayah": "Kabupaten Toraja Utara",
+      "kategori": "kabupaten",
+      "nama": "Kabupaten Toraja Utara",
+      "url": "https://torajautarakab.ina-sdi.or.id",
+      "url_csw": "https://torajautarakab.ina-sdi.or.id/csw",
+      "status": "ERROR"
+    },
+    {
+      "kode": "7371",
+      "wilayah": "Kota Makassar",
+      "kategori": "kota",
+      "nama": "Kota Makassar",
+      "url": "https://siatorok.makassarkota.go.id",
+      "url_csw": "https://services3.arcgis.com/q3g0HH9M99zRvCna/arcgis/rest/services",
+      "status": "ERROR"
+    },
+    {
+      "kode": "7372",
+      "wilayah": "Kota Parepare",
+      "kategori": "kota",
+      "nama": "Kota Parepare",
+      "url": "https://pareparekota.ina-sdi.or.id",
+      "url_csw": "https://pareparekota.ina-sdi.or.id/csw",
+      "status": "OK"
+    },
+    {
+      "kode": "7373",
+      "wilayah": "Kota Palopo",
+      "kategori": "kota",
+      "nama": "Kota Palopo",
+      "url": "https://geoportal.palopokota.go.id",
+      "url_csw": "https://geoportal.palopokota.go.id/csw",
+      "status": "OK"
+    },
+    {
+      "kode": "7401",
+      "wilayah": "Kabupaten Kolaka",
+      "kategori": "kabupaten",
+      "nama": "Kabupaten Kolaka",
+      "url": "https://geoportal.kolakakab.go.id",
+      "url_csw": "https://geoportal.kolakakab.go.id/csw",
+      "status": "OK"
+    },
+    {
+      "kode": "7402",
+      "wilayah": "Kabupaten Konawe",
+      "kategori": "kabupaten",
+      "nama": "Kabupaten Konawe",
+      "url": "https://geoportal.konawekab.go.id",
+      "url_csw": "https://geoportal.konawekab.go.id/csw",
+      "status": "ERROR"
+    },
+    {
+      "kode": "7408",
+      "wilayah": "Kabupaten Kolaka Utara",
+      "kategori": "kabupaten",
+      "nama": "Kabupaten Kolaka Utara",
+      "url": "https://kolutkab.ina-sdi.or.id",
+      "url_csw": "https://kolutkab.ina-sdi.or.id/csw",
+      "status": "ERROR"
+    },
+    {
+      "kode": "7411",
+      "wilayah": "Kabupaten Kolaka Timur",
+      "kategori": "kabupaten",
+      "nama": "Kabupaten Kolaka Timur",
+      "url": "https://geoportal.kolakatimurkab.go.id",
+      "url_csw": "https://geoportal.kolakatimurkab.go.id/catalogue/csw?SERVICE=CSW&REQUEST=GetCapabilities",
+      "status": "ERROR"
+    },
+    {
+      "kode": "7472",
+      "wilayah": "Kota Baubau",
+      "kategori": "kota",
+      "nama": "Kota Baubau",
+      "url": "http://geoportal.baubaukota.go.id",
+      "url_csw": "http://geoportal.baubaukota.go.id",
+      "status": "ERROR"
+    },
+    {
+      "kode": "7501",
+      "wilayah": "Kabupaten Gorontalo",
+      "kategori": "kabupaten",
+      "nama": "Kabupaten Gorontalo",
+      "url": "http://gorontalokab.ina-sdi.or.id",
+      "url_csw": "http://gorontalokab.ina-sdi.or.id/csw",
+      "status": "OK"
+    },
+    {
+      "kode": "7502",
+      "wilayah": "Kabupaten Boalemo",
+      "kategori": "kabupaten",
+      "nama": "Kabupaten Boalemo",
+      "url": "https://boalemokab.ina-sdi.or.id",
+      "url_csw": "https://boalemokab.ina-sdi.or.id/csw",
+      "status": "ERROR"
+    },
+    {
+      "kode": "7503",
+      "wilayah": "Kabupaten Bone Bolango",
+      "kategori": "kabupaten",
+      "nama": "Kabupaten Bone Bolango",
+      "url": "http://bonebolangokab.ina-sdi.or.id",
+      "url_csw": "http://bonebolangokab.ina-sdi.or.id/csw",
+      "status": "OK"
+    },
+    {
+      "kode": "7504",
+      "wilayah": "Kabupaten Pohuwato",
+      "kategori": "kabupaten",
+      "nama": "Kabupaten Pohuwato",
+      "url": "http://pohuwatokab.ina-sdi.or.id",
+      "url_csw": "http://pohuwatokab.ina-sdi.or.id/csw",
+      "status": "OK"
+    },
+    {
+      "kode": "7505",
+      "wilayah": "Kabupaten Gorontalo Utara",
+      "kategori": "kabupaten",
+      "nama": "Kabupaten Gorontalo Utara",
+      "url": "http://gorutkab.ina-sdi.or.id",
+      "url_csw": "http://gorutkab.ina-sdi.or.id/csw",
+      "status": "OK"
+    },
+    {
+      "kode": "7571",
+      "wilayah": "Kota Gorontalo",
+      "kategori": "kota",
+      "nama": "Kota Gorontalo",
+      "url": "https://gorontalokota.ina-sdi.or.id",
+      "url_csw": "https://gorontalokota.ina-sdi.or.id/csw",
+      "status": "ERROR"
+    },
+    {
+      "kode": "7604",
+      "wilayah": "Kabupaten Polewali Mandar",
+      "kategori": "kabupaten",
+      "nama": "Kabupaten Polewali Mandar",
+      "url": "http://polewalimandarkab.ina-sdi.or.id",
+      "url_csw": "http://polewalimandarkab.ina-sdi.or.id/csw",
+      "status": "OK"
+    },
+    {
+      "kode": "7606",
+      "wilayah": "Kabupaten Mamuju Tengah",
+      "kategori": "kabupaten",
+      "nama": "Kabupaten Mamuju Tengah",
+      "url": "https://mamujutengahkab.ina-sdi.or.id",
+      "url_csw": "https://mamujutengahkab.ina-sdi.or.id/csw",
+      "status": "ERROR"
+    },
+    {
+      "kode": "8101",
+      "wilayah": "Kabupaten Maluku Tengah",
+      "kategori": "kabupaten",
+      "nama": "Kabupaten Maluku Tengah",
+      "url": "https://maltengkab.ina-sdi.or.id",
+      "url_csw": "https://maltengkab.ina-sdi.or.id/csw",
+      "status": "OK"
+    },
+    {
+      "kode": "8109",
+      "wilayah": "Kabupaten Buru Selatan",
+      "kategori": "kabupaten",
+      "nama": "Kabupaten Buru Selatan",
+      "url": "https://geoportal.burselkab.go.id",
+      "url_csw": "https://geoportal.burselkab.go.id/csw",
+      "status": "ERROR"
+    },
+    {
+      "kode": "8171",
+      "wilayah": "Kota Ambon",
+      "kategori": "kota",
+      "nama": "Kota Ambon",
+      "url": "https://ambon.ina-sdi.or.id",
+      "url_csw": "https://ambon.ina-sdi.or.id/csw",
+      "status": "ERROR"
+    },
+    {
+      "kode": "8203",
+      "wilayah": "Kabupaten Halmahera Utara",
+      "kategori": "kabupaten",
+      "nama": "Kabupaten Halmahera Utara",
+      "url": "http://halmaherautarakab.ina-sdi.or.id",
+      "url_csw": "http://halmaherautarakab.ina-sdi.or.id/csw",
+      "status": "OK"
+    },
+    {
+      "kode": "8205",
+      "wilayah": "Kabupaten Kepulauan Sula",
+      "kategori": "kabupaten",
+      "nama": "Kabupaten Kepulauan Sula",
+      "url": "https://yanasua.kepulauansulakab.go.id",
+      "url_csw": "https://yanasua.kepulauansulakab.go.id/api/csw",
+      "status": "ERROR"
+    },
+    {
+      "kode": "8208",
+      "wilayah": "Kabupaten Pulau Taliabu",
+      "kategori": "kabupaten",
+      "nama": "Kabupaten Pulau Taliabu",
+      "url": "https://taliabukab.ina-sdi.or.id",
+      "url_csw": "https://taliabukab.ina-sdi.or.id/csw",
+      "status": "OK"
+    },
+    {
+      "kode": "9103",
+      "wilayah": "Kabupaten Jayapura",
+      "kategori": "kabupaten",
+      "nama": "Kabupaten Jayapura",
+      "url": "http://jayapurakab.ina-sdi.or.id",
+      "url_csw": "http://jayapurakab.ina-sdi.or.id/csw",
+      "status": "OK"
+    },
+    {
+      "kode": "9110",
+      "wilayah": "Kabupaten Sarmi",
+      "kategori": "kabupaten",
+      "nama": "Kabupaten Sarmi",
+      "url": "http://sarmikab.ina-sdi.or.id",
+      "url_csw": "http://sarmikab.ina-sdi.or.id/csw",
+      "status": "OK"
+    },
+    {
+      "kode": "9111",
+      "wilayah": "Kabupaten Keerom",
+      "kategori": "kabupaten",
+      "nama": "Kabupaten Keerom",
+      "url": "http://keeromkab.ina-sdi.or.id",
+      "url_csw": "http://keeromkab.ina-sdi.or.id/csw",
+      "status": "OK"
+    },
+    {
+      "kode": "9171",
+      "wilayah": "Kota Jayapura",
+      "kategori": "kota",
+      "nama": "Kota Jayapura",
+      "url": "http://jayapurakota.ina-sdi.or.id",
+      "url_csw": "http://jayapurakota.ina-sdi.or.id/csw",
+      "status": "OK"
+    },
+    {
+      "kode": "9202",
+      "wilayah": "Kabupaten Manokwari",
+      "kategori": "kabupaten",
+      "nama": "Kabupaten Manokwari",
+      "url": "https://manokwarikab.ina-sdi.or.id",
+      "url_csw": "https://manokwarikab.ina-sdi.or.id/csw",
+      "status": "ERROR"
+    },
+    {
+      "kode": "9203",
+      "wilayah": "Kabupaten Fakfak",
+      "kategori": "kabupaten",
+      "nama": "Kabupaten Fakfak",
+      "url": "https://fakfakkab.ina-sdi.or.id",
+      "url_csw": "https://fakfakkab.ina-sdi.or.id/csw",
+      "status": "ERROR"
+    },
+    {
+      "kode": "9206",
+      "wilayah": "Kabupaten Teluk Bintuni",
+      "kategori": "kabupaten",
+      "nama": "Kabupaten Teluk Bintuni",
+      "url": "https://satupeta.telukbintunikab.go.id",
+      "url_csw": "https://satupeta-geo.telukbintunikab.go.id/geoserver/ows?service=CSW&version=2.0.2&request=GetCapabilities",
+      "status": "ERROR"
+    },
+    {
+      "kode": "9207",
+      "wilayah": "Kabupaten Teluk Wondama",
+      "kategori": "kabupaten",
+      "nama": "Kabupaten Teluk Wondama",
+      "url": "http://wondamakab.ina-sdi.or.id",
+      "url_csw": "http://wondamakab.ina-sdi.or.id/csw",
+      "status": "OK"
+    },
+    {
+      "kode": "9208",
+      "wilayah": "Kabupaten Kaimana",
+      "kategori": "kabupaten",
+      "nama": "Kabupaten Kaimana",
+      "url": "https://kaimanakab.ina-sdi.or.id",
+      "url_csw": "https://kaimanakab.ina-sdi.or.id/csw",
+      "status": "ERROR"
+    },
+    {
+      "kode": "9211",
+      "wilayah": "Kabupaten Manokwari Selatan",
+      "kategori": "kabupaten",
+      "nama": "Kabupaten Manokwari Selatan",
+      "url": "https://manselkab.ina-sdi.or.id",
+      "url_csw": "https://manselkab.ina-sdi.or.id/csw",
+      "status": "ERROR"
+    },
+    {
+      "kode": "9212",
+      "wilayah": "Kabupaten Pegunungan Arfak",
+      "kategori": "kabupaten",
+      "nama": "Kabupaten Pegunungan Arfak",
+      "url": "http://pegafkab.ina-sdi.or.id",
+      "url_csw": "http://pegafkab.ina-sdi.or.id/csw",
+      "status": "OK"
+    },
+    {
+      "kode": "9301",
+      "wilayah": "Kabupaten Merauke",
+      "kategori": "kabupaten",
+      "nama": "Kabupaten Merauke",
+      "url": "https://geoportal.merauke.go.id",
+      "url_csw": "https://geoportal.merauke.go.id/csw",
+      "status": "OK"
+    },
+    {
+      "kode": "9404",
+      "wilayah": "Kabupaten Mimika",
+      "kategori": "kabupaten",
+      "nama": "Kabupaten Mimika",
+      "url": "https://sigma.mimikakab.go.id",
+      "url_csw": "https://geoportal.mimikakab.go.id/catalogue/csw",
+      "status": "OK"
+    },
+    {
+      "kode": "9502",
+      "wilayah": "Kabupaten Pegunungan Bintang",
+      "kategori": "kabupaten",
+      "nama": "Kabupaten Pegunungan Bintang",
+      "url": "https://pegbintangkab.ina-sdi.or.id",
+      "url_csw": "https://pegbintangkab.ina-sdi.or.id/csw",
+      "status": "ERROR"
+    },
+    {
+      "kode": "9601",
+      "wilayah": "Kabupaten Sorong",
+      "kategori": "kabupaten",
+      "nama": "Kabupaten Sorong",
+      "url": "https://sorongkab.ina-sdi.or.id",
+      "url_csw": "https://sorongkab.ina-sdi.or.id/csw",
+      "status": "OK"
+    },
+    {
+      "kode": "9602",
+      "wilayah": "Kabupaten Sorong Selatan",
+      "kategori": "kabupaten",
+      "nama": "Kabupaten Sorong Selatan",
+      "url": "https://sorongselatankab.ina-sdi.or.id",
+      "url_csw": "https://sorongselatankab.ina-sdi.or.id/csw",
+      "status": "OK"
+    },
+    {
+      "kode": "9603",
+      "wilayah": "Kabupaten Raja Ampat",
+      "kategori": "kabupaten",
+      "nama": "Kabupaten Raja Ampat",
+      "url": "http://rajaampatkab.ina-sdi.or.id",
+      "url_csw": "http://rajaampatkab.ina-sdi.or.id/csw",
+      "status": "OK"
+    },
+    {
+      "kode": "9604",
+      "wilayah": "Kabupaten Tambrauw",
+      "kategori": "kabupaten",
+      "nama": "Kabupaten Tambrauw",
+      "url": "https://tambrauwkab.ina-sdi.or.id",
+      "url_csw": "https://tambrauwkab.ina-sdi.or.id/csw",
+      "status": "OK"
+    },
+    {
+      "kode": "9605",
+      "wilayah": "Kabupaten Maybrat",
+      "kategori": "kabupaten",
+      "nama": "Kabupaten Maybrat",
+      "url": "http://maybratkab.ina-sdi.or.id",
+      "url_csw": "http://maybratkab.ina-sdi.or.id/csw",
+      "status": "OK"
+    },
+    {
+      "kode": "9671",
+      "wilayah": "Kota Sorong",
+      "kategori": "kota",
+      "nama": "Kota Sorong",
+      "url": "http://sorongkota.ina-sdi.or.id",
+      "url_csw": "http://sorongkota.ina-sdi.or.id/csw",
+      "status": "OK"
+    }
+  ],
+  "nasional": [
+    {
+      "nama": "Arsip Nasional Republik Indonesia",
+      "kategori": "lpnk",
+      "url": "https://geoportal.anri.go.id",
+      "url_csw": "https://geoportal.anri.go.id/csw",
+      "status": "ERROR"
+    },
+    {
+      "nama": "Badan Informasi Geospasial",
+      "kategori": "lpnk",
+      "url": "https://geoportal.big.go.id",
+      "url_csw": "https://geoportal.big.go.id/csw",
+      "status": "OK"
+    },
+    {
+      "nama": "Badan Meteorologi, Klimatologi, dan Geofisika",
+      "kategori": "lpnk",
+      "url": "https://gis.bmkg.go.id",
+      "url_csw": "https://gis.bmkg.go.id/csw",
+      "status": "OK"
+    },
+    {
+      "nama": "Badan Narkotika Nasional",
+      "kategori": "lpnk",
+      "url": "http://partmapservices.ina-sdi.or.id/arcgis/rest/services/BNN",
+      "url_csw": "http://partmapservices.ina-sdi.or.id/arcgis/rest/services/BNN",
+      "status": "ERROR"
+    },
+    {
+      "nama": "Badan Nasional Penanggulangan Bencana",
+      "kategori": "lpnk",
+      "url": "https://gis.bnpb.go.id",
+      "url_csw": "http://service1.inarisk.bnpb.go.id:6080/arcgis/rest/services",
+      "status": "ERROR"
+    },
+    {
+      "nama": "Badan Nasional Pencarian dan Pertolongan",
+      "kategori": "lpnk",
+      "url": "http://simasda.basarnas.go.id:8088",
+      "url_csw": "http://180.250.93.45:6080/arcgis/rest/services/BASARNAS/Mapserver",
+      "status": "ERROR"
+    },
+    {
+      "nama": "Badan Pangan Nasional",
+      "kategori": "lpnk",
+      "url": "https://geoportal.badanpangan.go.id",
+      "url_csw": "https://geoportal.badanpangan.go.id/csw",
+      "status": "OK"
+    },
+    {
+      "nama": "Badan Pengawas Obat dan Makanan",
+      "kategori": "lpnk",
+      "url": "https://gis.pom.go.id",
+      "url_csw": "https://gis.pom.go.id/csw",
+      "status": "OK"
+    },
+    {
+      "nama": "Badan Pengawas Tenaga Nuklir",
+      "kategori": "lpnk",
+      "url": "https://geoportal.bapeten.go.id",
+      "url_csw": "https://geoportal.bapeten.go.id/csw",
+      "status": "OK"
+    },
+    {
+      "nama": "Badan Pengusahaan Kawasan Perdagangan Bebas dan Pelabuhan Bebas Batam",
+      "kategori": "lns",
+      "url": "https://web-gis.bpbatam.go.id",
+      "url_csw": "https://katalogspasial.bpbatam.go.id/csw",
+      "status": "OK"
+    },
+    {
+      "nama": "Badan Pusat Statistik",
+      "kategori": "lpnk",
+      "url": "https://geoportal.bps.go.id/maps/home",
+      "url_csw": "https://geoportal.bps.go.id/server/rest/services",
+      "status": "ERROR"
+    },
+    {
+      "nama": "Badan Riset dan Inovasi Nasional",
+      "kategori": "lembaga pemerintah",
+      "url": "https://spacemap.brin.go.id",
+      "url_csw": "https://spacemap.brin.go.id/erdas-apollo/coverage_public/EAIM?request=getCapabilities&service=WCS",
+      "status": "ERROR"
+    },
+    {
+      "nama": "Kementerian Agama",
+      "kategori": "kementerian",
+      "url": "https://geoportal.kemenag.go.id",
+      "url_csw": "https://geoportal.kemenag.go.id/csw",
+      "status": "ERROR"
+    },
+    {
+      "nama": "Kementerian Agraria dan Tata Ruang/Badan Pertanahan Nasional",
+      "kategori": "kementerian / lpnk",
+      "url": "https://bhumi.atrbpn.go.id",
+      "url_csw": "https://gistaru.atrbpn.go.id/arcgis/rest",
+      "status": "ERROR"
+    },
+    {
+      "nama": "Kementerian Dalam Negeri",
+      "kategori": "kementerian",
+      "url": "https://pelita.kemendagri.go.id",
+      "url_csw": "https://map.kemendagri.go.id/catalogue/csw",
+      "status": "OK"
+    },
+    {
+      "nama": "Kementerian Desa dan Pembangunan Daerah Tertinggal",
+      "kategori": "kementerian",
+      "url": "https://gis-portal.kemendesa.go.id/portal/home",
+      "url_csw": "https://gis-portal.kemendesa.go.id/server/rest/services",
+      "status": "ERROR"
+    },
+    {
+      "nama": "Kementerian Ekonomi Kreatif/Badan Ekonomi Kreatif",
+      "kategori": "kementerian / lpnk",
+      "url": "https://geoportal.ekraf.go.id",
+      "url_csw": "https://geoportal.ekraf.go.id/csw",
+      "status": "ERROR"
+    },
+    {
+      "nama": "Kementerian Energi dan Sumber Daya Mineral",
+      "kategori": "kementerian",
+      "url": "https://geoportal.esdm.go.id",
+      "url_csw": "https://geoportal.esdm.go.id/geonetwork/srv/eng/csw?SERVICE=CSW&VERSION=2.0.2&REQUEST=GetCapabilities",
+      "status": "ERROR"
+    },
+    {
+      "nama": "Kementerian Hak Asasi Manusia",
+      "kategori": "kementerian",
+      "url": "https://geoportal.kemenham.go.id",
+      "url_csw": "https://geoportal.kemenham.go.id/csw",
+      "status": "OK"
+    },
+    {
+      "nama": "Kementerian Hukum",
+      "kategori": "kementerian",
+      "url": "https://geoportal.kemenkum.go.id",
+      "url_csw": "https://geoportal.kemenkum.go.id/csw",
+      "status": "OK"
+    },
+    {
+      "nama": "Kementerian Imigrasi dan Pemasyarakatan",
+      "kategori": "kementerian",
+      "url": "https://geoportal.kemenimipas.go.id",
+      "url_csw": "https://geoportal.kemenimipas.go.id/csw",
+      "status": "ERROR"
+    },
+    {
+      "nama": "Kementerian Kehutanan",
+      "kategori": "kementerian",
+      "url": "https://sigap.kehutanan.go.id",
+      "url_csw": "https://sigap.kehutanan.go.id/sigap-forge-geoserver-2026/csw",
+      "status": "ERROR"
+    },
+    {
+      "nama": "Kementerian Kelautan dan Perikanan",
+      "kategori": "kementerian",
+      "url": "https://portaldata.kkp.go.id",
+      "url_csw": "https://portaldata.kkp.go.id/gis/csw?service=CSW&request=GetCapabilities",
+      "status": "ERROR"
+    },
+    {
+      "nama": "Kementerian Kependudukan dan Pembangunan Keluarga/Badan Kependudukan dan Keluarga Berencana Nasional",
+      "kategori": "kementerian / lpnk",
+      "url": "https://geoportal.kemendukbangga.go.id",
+      "url_csw": "https://geoportal.kemendukbangga.go.id/csw",
+      "status": "OK"
+    },
+    {
+      "nama": "Kementerian Kesehatan",
+      "kategori": "kementerian",
+      "url": "http://gis-geoserver.kemkes.go.id",
+      "url_csw": "http://gis-geoserver.kemkes.go.id/csw",
+      "status": "ERROR"
+    },
+    {
+      "nama": "Kementerian Ketenagakerjaan",
+      "kategori": "kementerian",
+      "url": "https://geoportal.kemnaker.go.id",
+      "url_csw": "https://geoportal.kemnaker.go.id/csw",
+      "status": "OK"
+    },
+    {
+      "nama": "Kementerian Keuangan",
+      "kategori": "kementerian",
+      "url": "https://geoportal.kemenkeu.go.id",
+      "url_csw": "https://geoportal.kemenkeu.go.id/csw",
+      "status": "ERROR"
+    },
+    {
+      "nama": "Kementerian Komunikasi dan Digital",
+      "kategori": "kementerian",
+      "url": "https://data.komdigi.go.id/satu-peta",
+      "url_csw": "https://data.komdigi.go.id/api/geospasial/csw",
+      "status": "OK"
+    },
+    {
+      "nama": "Kementerian Koordinator Bidang Infrastruktur dan Pembangunan Kewilayahan",
+      "kategori": "kementerian koordinator",
+      "url": "https://geoportal.kemenkoinfra.go.id",
+      "url_csw": "https://geoportal.kemenkoinfra.go.id/csw",
+      "status": "OK"
+    },
+    {
+      "nama": "Kementerian Koordinator Bidang Pembangunan Manusia dan Kebudayaan",
+      "kategori": "kementerian koordinator",
+      "url": "https://geoportal.kemenkopmk.go.id",
+      "url_csw": "https://geoportal.kemenkopmk.go.id/csw",
+      "status": "OK"
+    },
+    {
+      "nama": "Kementerian Koordinator Bidang Perekonomian",
+      "kategori": "kementerian koordinator",
+      "url": "https://geoportal.ekon.go.id",
+      "url_csw": "https://geoportal.ekon.go.id/csw",
+      "status": "OK"
+    },
+    {
+      "nama": "Kementerian Koordinator Bidang Politik dan Keamanan",
+      "kategori": "kementerian koordinator",
+      "url": "https://geoportal.polkam.go.id",
+      "url_csw": "https://geoportal.polkam.go.id/csw",
+      "status": "ERROR"
+    },
+    {
+      "nama": "Kementerian Koperasi",
+      "kategori": "kementerian",
+      "url": "http://peta.merahputih.kop.id",
+      "url_csw": "http://peta.merahputih.kop.id/csw",
+      "status": "ERROR"
+    },
+    {
+      "nama": "Kementerian Lingkungan Hidup/Badan Pengendalian Lingkungan Hidup",
+      "kategori": "kementerian / lpnk",
+      "url": "https://egis.kemenlh.go.id",
+      "url_csw": "https://egis.kemenlh.go.id/csw?service=CSW&version=2.0.2&request=GetCapabilities",
+      "status": "OK"
+    },
+    {
+      "nama": "Kementerian Luar Negeri",
+      "kategori": "kementerian",
+      "url": "http://geoportal.kemlu.go.id",
+      "url_csw": "http://geoportal.kemlu.go.id/csw",
+      "status": "ERROR"
+    },
+    {
+      "nama": "Kementerian Pariwisata",
+      "kategori": "kementerian",
+      "url": "https://geoportal.kemenpar.go.id",
+      "url_csw": "https://geodashboard.kemenpar.go.id/catalogue/csw",
+      "status": "OK"
+    },
+    {
+      "nama": "Kementerian Pekerjaan Umum",
+      "kategori": "kementerian",
+      "url": "https://sigi.pu.go.id",
+      "url_csw": "https://sigi.pu.go.id/csw",
+      "status": "OK"
+    },
+    {
+      "nama": "Kementerian Pendayagunaan Aparatur Negara dan Reformasi Birokrasi (Kemenpan RB)",
+      "kategori": "kementerian",
+      "url": "https://geoportal.menpan.go.id",
+      "url_csw": "https://geoportal.menpan.go.id/catalogue/csw",
+      "status": "ERROR"
+    },
+    {
+      "nama": "Kementerian Pendidikan Dasar dan Menengah",
+      "kategori": "kementerian",
+      "url": "https://geoportal.data.kemendikdasmen.go.id",
+      "url_csw": "https://geonode.data.kemendikdasmen.go.id/catalogue/csw?service=CSW&version=2.0.2&request=GetCapabilities",
+      "status": "OK"
+    },
+    {
+      "nama": "Kementerian Perdagangan",
+      "kategori": "kementerian",
+      "url": "https://kemendag.ina-sdi.or.id",
+      "url_csw": "https://kemendag.ina-sdi.or.id/csw",
+      "status": "ERROR"
+    },
+    {
+      "nama": "Kementerian Perencanaan Pembangunan Nasional/Badan Perencanaan Pembangunan Nasional",
+      "kategori": "kementerian / lpnk",
+      "url": "https://datarenbang.bappenas.go.id",
+      "url_csw": "https://datarenbang.bappenas.go.id/geoportal/perencanaan-pembangunan-nasional/eng/csw?SERVICE=CSW&REQUEST=GetCapabilities",
+      "status": "ERROR"
+    },
+    {
+      "nama": "Kementerian Perhubungan",
+      "kategori": "kementerian",
+      "url": "https://gishub.kemenhub.go.id",
+      "url_csw": "https://gishub.kemenhub.go.id/csw",
+      "status": "OK"
+    },
+    {
+      "nama": "Kementerian Perindustrian",
+      "kategori": "kementerian",
+      "url": "http://geoportal.kemenperin.go.id",
+      "url_csw": "http://geoportal.kemenperin.go.id/csw",
+      "status": "ERROR"
+    },
+    {
+      "nama": "Kementerian Pertahanan",
+      "kategori": "kementerian",
+      "url": "https://geoportal.kemhan.go.id",
+      "url_csw": "https://geoportal.kemhan.go.id/csw",
+      "status": "ERROR"
+    },
+    {
+      "nama": "Kementerian Pertanian",
+      "kategori": "kementerian",
+      "url": "https://geoportal.pertanian.go.id/portal/apps/sites/#/pertaniangeoportal",
+      "url_csw": "https://geospasial.pertanian.go.id/csw",
+      "status": "OK"
+    },
+    {
+      "nama": "Kementerian Perumahan dan Kawasan Permukiman",
+      "kategori": "kementerian",
+      "url": "https://sig.pkp.go.id",
+      "url_csw": "https://sig.pkp.go.id/csw",
+      "status": "OK"
+    },
+    {
+      "nama": "Kepolisian Negara Republik Indonesia",
+      "kategori": "alat negara",
+      "url": "http://partmapservices.ina-sdi.or.id/arcgis/rest/services/POLRI",
+      "url_csw": "http://partmapservices.ina-sdi.or.id/arcgis/rest/services/POLRI",
+      "status": "ERROR"
+    },
+    {
+      "nama": "Lembaga Administrasi Negara",
+      "kategori": "lpnk",
+      "url": "https://lan.ina-sdi.or.id",
+      "url_csw": "https://lan.ina-sdi.or.id/csw",
+      "status": "OK"
+    },
+    {
+      "nama": "Lembaga Kebijakan Pengadaan Barang/Jasa Pemerintah",
+      "kategori": "lpnk",
+      "url": "https://geoportal.lkpp.go.id",
+      "url_csw": "https://geoportal.lkpp.go.id/csw",
+      "status": "OK"
+    },
+    {
+      "nama": "Perpustakaan Nasional Republik Indonesia",
+      "kategori": "lpnk",
+      "url": "https://gis.perpusnas.go.id",
+      "url_csw": "https://gis.perpusnas.go.id/catalogue/csw?SERVICE=CSW&REQUEST=GetCapabilities",
+      "status": "OK"
+    },
+    {
+      "nama": "Pusat Pelaporan dan Analisis Transaksi Keuangan (PPATK)",
+      "kategori": "lns",
+      "url": "https://geoportal.ppatk.go.id",
+      "url_csw": "https://geoportal.ppatk.go.id/csw",
+      "status": "ERROR"
+    },
+    {
+      "nama": "Sekretariat Jenderal Dewan Perwakilan Daerah",
+      "kategori": "lns",
+      "url": "https://geo.dpd.go.id",
+      "url_csw": "https://geometa.dpd.go.id/csw",
+      "status": "OK"
+    },
+    {
+      "nama": "Sekretariat Jenderal Dewan Perwakilan Rakyat",
+      "kategori": "lns",
+      "url": "https://geonode.dpr.go.id",
+      "url_csw": "https://geonode.dpr.go.id/catalogue/csw",
+      "status": "OK"
+    },
+    {
+      "nama": "Sekretariat Jenderal Majelis Permusyawaratan Rakyat",
+      "kategori": "lns",
+      "url": "https://geoportal.mpr.go.id",
+      "url_csw": "https://geoportal.mpr.go.id/catalogue/csw",
+      "status": "OK"
+    }
+  ]
+}
